@@ -13,7 +13,7 @@
 
 #### Sprint 1:
 
-* [Micro Sprint 1]()
-* [Micro Sprint 2]() 
-* [Micro Sprint 3]()
-* [Micro Sprint 4]()
+* [Micro Sprint 1](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-1)
+* [Micro Sprint 2](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-2) 
+* [Micro Sprint 3](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-3)
+* [Micro Sprint 4](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-4)
