@@ -8,3 +8,12 @@
 * Evelin Vanessa Villamil Guerrero - e.villamilg@uniandes.edu.co - EvelinVillamil5
 * Jonathan Obed Cabanzo Certuche - jo.cabanzo@uniandes.edu.co - ObedCabanzo
 * Santiago Forero Gutierrez - s.forerog@uniandes.edu.co - Santfogu
+
+### Table of content:
+
+#### Sprint 1:
+
+* [Micro Sprint 1]()
+* [Micro Sprint 2]() 
+* [Micro Sprint 3]()
+* [Micro Sprint 4# ]()
