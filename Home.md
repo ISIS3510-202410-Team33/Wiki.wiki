@@ -9,6 +9,13 @@
 * Jonathan Obed Cabanzo Certuche - jo.cabanzo@uniandes.edu.co - ObedCabanzo
 * Santiago Forero Gutierrez - s.forerog@uniandes.edu.co - Santfogu
 
+### Issues of interest:
+
+* Issue 1
+* Issue 2
+* Issue 3
+* Issue 4
+
 ### Table of content:
 
 #### Sprint 1:
