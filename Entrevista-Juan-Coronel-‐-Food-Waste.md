@@ -1,7 +1,7 @@
-## Audio Full Interview Link
+### Audio Full Interview Link
 * [Descargar entrevista](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Juan%20Esteban%20Coronel%20Yela/Entrevista%20Juan%20Coronel.mp3)
 
-## Transcript (questions + purpose)
+### Transcript (questions + purpose)
 Entrevistador: Primero, ¿podrías darnos tu nombre, tu información y a qué te dedicas? Por favor.
 Propósito: Obtener información básica sobre la identidad y ocupación del entrevistado.
 Técnica: Pregunta de introducción para establecer contacto y crear un ambiente inicial.
@@ -66,9 +66,9 @@ Entrevistador: Si no tienes más que añadir, Julián, ¿quisieras dar un últim
 Propósito: Brindar al entrevistado la oportunidad de compartir comentarios finales o reflexiones adicionales.
 Técnica: Pregunta abierta para permitir comentarios finales o aportes adicionales del entrevistado.
 
-## 4 Insights
+### 4 Insights
 
-### Insight 1:
+#### Insight 1:
 
 What is somebody doing in a particular situation?
 - Situación: En el hogar, las personas compran más alimentos de los necesarios y los tiran cuando se echan a perder.
@@ -82,7 +82,7 @@ Why is he/she doing that (in such a particular way)?
 Who is involved in the situation?
 - Situación: Todos en el hogar están involucrados, pero se observa especialmente en personas de diferentes edades.
 
-### Insight 2:
+#### Insight 2:
 
 What is somebody doing in a particular situation?
 - Situación: En restaurantes, los comensales piden más comida de la que pueden consumir y dejan la mitad en el plato.
@@ -96,7 +96,7 @@ Why is he/she doing that (in such a particular way)?
 Who is involved in the situation?
 - Situación: Comensales de diferentes edades participan en este comportamiento, pero los jóvenes son más propensos.
 
-### Insight 3:
+#### Insight 3:
 
 What is somebody doing in a particular situation?
 - Situación: Falta de iniciativas comunitarias para abordar el desperdicio de alimentos.
@@ -110,7 +110,7 @@ Why is he/she doing that (in such a particular way)?
 Who is involved in the situation?
 - Situación: La comunidad en su conjunto está involucrada, pero la falta de líderes o iniciativas específicas es evidente.
 
-### Insight 4:
+#### Insight 4:
 
 What is somebody doing in a particular situation?
 - Situación: Falta de conocimiento sobre iniciativas existentes para reducir el desperdicio de alimentos en Bogotá.
