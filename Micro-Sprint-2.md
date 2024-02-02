@@ -13,8 +13,8 @@
 * [Daniel Vargas Interview - Campus interactive map](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Daniel-Vargas-Interview-%E2%80%90-Campus-interactive-map)
 
 ### 3. Interview Summaries:
-* **Audio Summary:** 
-* **Audio of interviews:** each link is the own interview page*
+* **Interview Summary:** 
+* **Full interview recordings:** *All interview recordings are available on the interview page of each member, located in the interviews section.
 
 ### 4. Insights:
 * The four (4) insights of each interview is in the own interview page*
