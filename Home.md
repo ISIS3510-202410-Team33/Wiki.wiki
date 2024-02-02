@@ -11,10 +11,10 @@
 
 ### Issues of interest:
 
-* Issue 1
-* Issue 2
-* Issue 3
-* Issue 4
+* [University marketplace/ bartering app](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/University-marketplace--bartering-app)
+* [Campus interactive map application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Campus-interactive-map-application)
+* [Food waste in Bogotá](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Food-waste-in-Bogota)
+* [Company outplacement application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Company-outplacement-application)
 
 ### Table of content:
 
