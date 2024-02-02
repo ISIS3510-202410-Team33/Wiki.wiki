@@ -8,8 +8,7 @@ Interviewer: Hi, how are you? My name is Santiago, and I appreciate you taking t
 Purpose: Establish rapport and introduce the topic of discussion.
 
 Technique: Introduction question to establish contact and create an initial atmosphere.
-
-
+\n
 
 Interviewer: What factors contribute to the lack of access to academic materials?
 
