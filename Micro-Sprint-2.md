@@ -1,25 +1,26 @@
 # Micro Sprint 2
 
-## 1. Problems selected
-* 
-*
-*
-*
+### 1. Selected problems:
+* [University marketplace/ bartering app](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/University-marketplace--bartering-app)
+* [Campus interactive map application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Campus-interactive-map-application)
+* [Food waste in Bogotá](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Food-waste-in-Bogota)
+* [Company outplacement application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Company-outplacement-application)
 
-## 2. Interviews
+
+### 2. Interviews:
 * [Juan Coronel Interview - Food Waste](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Entrevista-Juan-Coronel-%E2%80%90-Food-Waste)
 * [Santiago Forero Interview - University Marketplace](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Entrevista-Santiago-Forero-%E2%80%90-University-Marketplace)
 
-## 3. Interview Summary
+### 3. Interview Summaries:
 * **Audio Summary:** 
 * **Audio of interviews:** each link is the own interview page*
 
-## 4. Insights 
+### 4. Insights 
 * The four (4) insights of each interview is in the own interview page*
 
-## 5. Journey Maps
+### 5. Journey Maps
 * [Link to Journey Maps](https://www.canva.com/design/DAF7kNac93c/H7OBgoBv9u2K14D7TNVzXw/edit?utm_content=DAF7kNac93c&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-## 6. Brainstorming
+### 6. Brainstorming
 
-## 7. Prototype (blueprint)
+### 7. Prototype (blueprint)
