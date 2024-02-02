@@ -3,11 +3,47 @@
 
 ## Transcript (questions + purpose)
 
-Entrevistador: 
+Interviewer: Hi, how are you? My name is Santiago, and I appreciate you taking the time to talk to me about the waste or underuse of academic materials by university students. Could you share your experience with acquiring and using academic materials during your studies?
 
-Propósito: 
+Purpose: Establish rapport and introduce the topic of discussion.
 
-Técnica: 
+Technique: Introduction question to establish contact and create an initial atmosphere.
+
+Interviewer: What factors contribute to the lack of access to academic materials?
+
+Purpose: Identify factors contributing to the lack of access to academic materials.
+
+Technique: Open-ended question to explore underlying reasons.
+
+Interviewer: What do you think about creating a platform for the university community where students can exchange or sell academic materials?
+
+Purpose: Evaluate the interviewee's opinion on the proposed solution.
+
+Technique: Direct question to obtain the interviewee's perspective.
+
+Interviewer: What factors do you believe are essential for the success of such a platform?
+
+Purpose: Identify key factors for the success of the proposed platform.
+
+Technique: Direct question to obtain specific insights.
+
+Interviewer: Do you think students would actively participate in a platform for exchanging academic materials?
+
+Purpose: Assess the interviewee's perception of student participation in the platform.
+
+Technique: Direct question to gather the interviewee's perspective.
+
+Interviewer: Should the university have a role in promoting or supporting these platforms?
+
+Purpose: Explore the interviewee's opinion on the university's involvement in supporting the platform.
+
+Technique: Direct question to elicit the interviewee's viewpoint.
+
+Interviewer: If you have nothing else to add, Julian, would you like to give a final comment for this interview?
+
+Purpose: Allow the interviewee to share final thoughts or reflections.
+
+Technique: Open-ended question to invite additional comments or reflections from the interviewee.
 
 
 ## 4 Insights
