@@ -14,10 +14,10 @@
 
 ### 3. Interview Summaries:
 * **Interview Summary:** 
-* **Full interview recordings:** *All interview recordings are available on the interview page of each member, located in the [interviews section](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Micro-Sprint-2#2-interviews).
+* **Full interview recordings:** All interview recordings can be accessed through the dedicated interview page for each member, situated within the [interviews section](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Micro-Sprint-2#2-interviews).
 
 ### 4. Insights:
-* The four (4) insights of each interview is in the own interview page*
+* All insights can be accessed through the dedicated interview page for each member, situated within the [interviews section](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Micro-Sprint-2#2-interviews).
 
 ### 5. Journey Maps:
 * [Link to Journey Maps](https://www.canva.com/design/DAF7kNac93c/H7OBgoBv9u2K14D7TNVzXw/edit?utm_content=DAF7kNac93c&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
