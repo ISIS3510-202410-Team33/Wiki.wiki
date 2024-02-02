@@ -66,7 +66,7 @@ Entrevistador: Si no tienes más que añadir, Julián, ¿quisieras dar un últim
 Propósito: Brindar al entrevistado la oportunidad de compartir comentarios finales o reflexiones adicionales.
 Técnica: Pregunta abierta para permitir comentarios finales o aportes adicionales del entrevistado.
 
-# 4 Insights
+## 4 Insights
 
 ### Insight 1:
 
