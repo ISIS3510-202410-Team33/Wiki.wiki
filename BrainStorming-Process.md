@@ -10,16 +10,19 @@ Individual Idea Generation:
 
 * Give each team member time to generate individual ideas and solutions.
 Encourage creativity and thinking outside the box.
+![discussion1](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Foto%20Discusion%201.jpeg?raw=true)
 
 ### 2. Roundtable Discussion:
 
 * Conduct a roundtable discussion to share individual ideas.
 Allow for open dialogue and encourage constructive feedback.
+![Discussion 2](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Foto%20Discusion%202.jpeg?raw=true)
 
 ### 3. Consolidation on Miro Board:
 
 * Set up a Miro board and have team members add their ideas visually.
 Group similar ideas and identify key themes emerging from the brainstorming session.
+![Miro Board](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Miro%20discusion.jpeg?raw=true)
 
 ### 4. Affinity Mapping:
 
