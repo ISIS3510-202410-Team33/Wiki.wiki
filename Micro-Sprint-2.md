@@ -14,7 +14,7 @@
 
 ### 3. Interview Summaries:
 * **Interview Summary:** 
-* **Full interview recordings:** *All interview recordings are available on the interview page of each member, located in the interviews section.
+* **Full interview recordings:** *All interview recordings are available on the interview page of each member, located in the [interviews section](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Micro-Sprint-2#2-interviews).
 
 ### 4. Insights:
 * The four (4) insights of each interview is in the own interview page*
