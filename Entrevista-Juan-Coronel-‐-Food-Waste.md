@@ -1,5 +1,6 @@
 ## Audio Full Interview Link
-*
+* https://github.com/ISIS3510-202410-Team3/Wiki/blob/main/Entrevista%20Juan%20Coronel.mp3
+
 ## Transcript (questions + purpose)
 Entrevistador: Primero, ¿podrías darnos tu nombre, tu información y a qué te dedicas? Por favor.
 Propósito: Obtener información básica sobre la identidad y ocupación del entrevistado.
@@ -64,3 +65,61 @@ Técnica: Preguntas hipotéticas para obtener respuestas sobre la actitud y disp
 Entrevistador: Si no tienes más que añadir, Julián, ¿quisieras dar un último comentario para esta entrevista?
 Propósito: Brindar al entrevistado la oportunidad de compartir comentarios finales o reflexiones adicionales.
 Técnica: Pregunta abierta para permitir comentarios finales o aportes adicionales del entrevistado.
+
+# 4 Insights
+
+### Insight 1:
+
+What is somebody doing in a particular situation?
+- Situación: En el hogar, las personas compran más alimentos de los necesarios y los tiran cuando se echan a perder.
+
+How is he/she behaving and how is he/she doing the observed actions/behaviors?
+- Situación: La acción de tirar alimentos parece automática, sin una pausa reflexiva.
+
+Why is he/she doing that (in such a particular way)?
+- Situación: La falta de conciencia y planificación contribuye a esta acción, ya que las personas no consideran el impacto ambiental y económico del desperdicio.
+
+Who is involved in the situation?
+- Situación: Todos en el hogar están involucrados, pero se observa especialmente en personas de diferentes edades.
+
+### Insight 2:
+
+What is somebody doing in a particular situation?
+- Situación: En restaurantes, los comensales piden más comida de la que pueden consumir y dejan la mitad en el plato.
+
+How is he/she behaving and how is he/she doing the observed actions/behaviors?
+- Situación: La gente parece hacerlo sin pensar, como si fuera una costumbre aceptada.
+
+Why is he/she doing that (in such a particular way)?
+- Situación: La falta de conciencia y la percepción de que la comida no está fresca contribuyen a este comportamiento.
+
+Who is involved in the situation?
+- Situación: Comensales de diferentes edades participan en este comportamiento, pero los jóvenes son más propensos.
+
+### Insight 3:
+
+What is somebody doing in a particular situation?
+- Situación: Falta de iniciativas comunitarias para abordar el desperdicio de alimentos.
+
+How is he/she behaving and how is he/she doing the observed actions/behaviors?
+- Situación: La comunidad parece no estar tomando medidas significativas para abordar el problema.
+
+Why is he/she doing that (in such a particular way)?
+- Situación: Puede deberse a la falta de conciencia colectiva o la percepción de que el problema no es prioritario.
+
+Who is involved in the situation?
+- Situación: La comunidad en su conjunto está involucrada, pero la falta de líderes o iniciativas específicas es evidente.
+
+### Insight 4:
+
+What is somebody doing in a particular situation?
+- Situación: Falta de conocimiento sobre iniciativas existentes para reducir el desperdicio de alimentos en Bogotá.
+
+How is he/she behaving and how is he/she doing the observed actions/behaviors?
+- Situación: La falta de información sugiere una falta de conexión entre la población y las posibles soluciones.
+
+Why is he/she doing that (in such a particular way)?
+- Situación: La falta de conciencia sobre las iniciativas puede deberse a una falta de divulgación o acceso a la información.
+
+Who is involved in the situation?
+- Situación: Toda la población está involucrada, pero la falta de comunicación efectiva juega un papel crucial en este escenario.
