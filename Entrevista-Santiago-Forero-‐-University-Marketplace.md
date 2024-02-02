@@ -1,5 +1,5 @@
 ## Audio Full Interview Link
-* https://github.com/ISIS3510-202410-Team3/Wiki/blob/main/Entrevista%20Santiago%20Forero.mp3
+* [Descargar entrevista](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Santiago%20Forero%20Gutierrez/Entrevista%20Santiago%20Forero.mp3)
 
 ## Transcript (questions + purpose)
 
