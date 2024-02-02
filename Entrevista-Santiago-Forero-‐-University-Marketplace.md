@@ -3,13 +3,14 @@
 
 ## Transcript (questions + purpose)
 
-> Interviewer: Hi, how are you? My name is Santiago, and I appreciate you taking the time to talk to me about the waste or underuse of academic materials by university students. Could you share your experience with acquiring and using academic materials during your studies?
+Interviewer: Hi, how are you? My name is Santiago, and I appreciate you taking the time to talk to me about the waste or underuse of academic materials by university students. Could you share your experience with acquiring and using academic materials during your studies?
 
 Purpose: Establish rapport and introduce the topic of discussion.
 
 Technique: Introduction question to establish contact and create an initial atmosphere.
+ 
 
-> Interviewer: What factors contribute to the lack of access to academic materials?
+Interviewer: What factors contribute to the lack of access to academic materials?
 
 Purpose: Identify factors contributing to the lack of access to academic materials.
 
