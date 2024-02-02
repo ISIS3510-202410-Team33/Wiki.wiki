@@ -1,7 +1,7 @@
 # Micro Sprint 2
 
 ### 1. Selected problems:
-* [University marketplace/ bartering app](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/University-marketplace--bartering-app)
+* [University marketplace application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/University-marketplace--bartering-app)
 * [Campus interactive map application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Campus-interactive-map-application)
 * [Food waste in Bogotá](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Food-waste-in-Bogota)
 * [Company outplacement application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Company-outplacement-application)
