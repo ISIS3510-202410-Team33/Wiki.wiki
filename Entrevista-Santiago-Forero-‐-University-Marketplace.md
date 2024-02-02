@@ -10,6 +10,7 @@ Purpose: Establish rapport and introduce the topic of discussion.
 Technique: Introduction question to establish contact and create an initial atmosphere.
 
 
+
 Interviewer: What factors contribute to the lack of access to academic materials?
 
 Purpose: Identify factors contributing to the lack of access to academic materials.
