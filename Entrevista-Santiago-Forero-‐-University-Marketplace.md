@@ -1,3 +1,17 @@
+## Audio Full Interview Link
+* https://github.com/ISIS3510-202410-Team3/Wiki/blob/main/Entrevista%20Santiago%20Forero.mp3
+
+## Transcript (questions + purpose)
+
+Entrevistador: 
+
+Propósito: 
+
+Técnica: 
+
+
+## 4 Insights
+
 ### Insight 1:
 
 **What:** University students face difficulties in acquiring and using academic materials due to the temporary nature of their need and lack of access to resources.
