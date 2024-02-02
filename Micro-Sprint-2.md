@@ -10,6 +10,7 @@
 ### 2. Interviews:
 * [Juan Coronel Interview - Food Waste](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Entrevista-Juan-Coronel-%E2%80%90-Food-Waste)
 * [Santiago Forero Interview - University Marketplace](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Entrevista-Santiago-Forero-%E2%80%90-University-Marketplace)
+* [Daniel Vargas Interview - Campus interactive app](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Daniel-Vargas-Interview-%E2%80%90-Campus-interactive-app)
 
 ### 3. Interview Summaries:
 * **Audio Summary:** 
