@@ -68,7 +68,7 @@ Answer: I think it's what there is now, I think we are heading towards that in e
 Purpose: get an opinion on a vague idea of the solution and one of its key aspects.
 Technique: open-ended question with context.
 
-# Key Insights
+# Key insights
 ## Insight 1
 **Who**: recently fired people that use an outplacement service.
 
@@ -88,5 +88,22 @@ Technique: open-ended question with context.
 **Why**: the pandemic, the evolution of internet communications and the new focus on free time and comfortability makes virtual outplacement services more attractive than before.
 
 ## Insight 3
+**Who**: recently fired people in a tight economic situation that are offered an outplacement service.
+
+**What**: value compensation over a long outplacement.
+
+**How**: would choose a higher compensation with a shorter outplacement if given the option.
+
+**Why**: in those circumstances, the priority is to keep liquidity over everything else.
 
 ## Insight 4
+**Who**: recently fired people that are offered an outplacement service.
+
+**What**: might prefer a shorter or longer process of outplacement depending on their personal preferences.
+
+**How**: might express boredom or tiredness towards a service that doesn't fit their desired time frame.
+
+**Why**: in order to move on quicklier or slowlier, still subject to their way of coping with the firing on various psychological levels.
+
+# Final thoughts
+Although the interview went well, it could be improved by not hinting at possible answers in the questions. This prevents bias towards answers that the interviewer might desire. Additionally, more interviews are required to validate the truthfulness of the key insights.
