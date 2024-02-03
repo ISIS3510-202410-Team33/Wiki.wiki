@@ -76,7 +76,7 @@ Technique: open-ended question with context.
 
 **How**: by assisting to in-person outplacement sessions.
 
-**Why**: it provides a valuable experience, for instance, through networking.
+**Why**: it provides a valuable experience, for instance, through networking. Moreover, face-to-face interactions may be preferred after remote experiences during the pandemic.
 
 ## Insight 2
 **Who**: recently fired people that worked remotely, live far away or have difficulties moving in a city. 
