@@ -15,7 +15,7 @@
 * [Evelin Villamil Interview - Campus interactive map](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Evelin-Villamil-Interview-%E2%80%90-Campus-interactive-map)
 
 ### 3. Interview Summaries:
-* **Interview Summary:** 
+* **Interview Summary:** [Download Summary](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Audio/Interview%20Summary.mp3)
 * **Full interview recordings:** All interview recordings can be accessed through the dedicated interview page for each member, situated within the [interviews section](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Micro-Sprint-2#2-interviews).
 
 ### 4. Insights:
