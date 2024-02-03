@@ -63,3 +63,10 @@ Assign responsibilities to team members for further exploration or research.
 
 * Establish a feedback loop where team members can provide ongoing input and suggestions.
 Schedule regular check-ins to discuss progress and address any emerging challenges.
+
+### 12. convergence process
+
+* The following consolidated idea is the result of a convergence process aimed at determining the most suitable solution:
+
+* It has been by the group that the most appropriate solution is a mobile application where a student can observe a 3D model of the university. This model, using satellite location, enables the student to visualize the shortest route to the desired university location. The application includes important areas of the university, such as green zones, buildings, and recreational sites.
+
