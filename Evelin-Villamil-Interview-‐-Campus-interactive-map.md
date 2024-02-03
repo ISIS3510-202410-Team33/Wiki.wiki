@@ -30,9 +30,9 @@ Entrevistador: En general, ¿crees que una aplicación así sería una buena inv
 
 Entrevistador: Perfecto Johan. ¡Agradezco que hayas compartido tu tiempo y perspectiva conmigo hoy! No cabe duda de que una aplicación como esta sería muy beneficiosa para la universidad.
 
-####INSIGHTS
+#### INSIGHTS
 
-###Insight 1: 
+### Insight 1: 
 What is somebody doing in a particular situation?
 -	Situación: Un estudiante de primer semestre busca desesperadamente su próxima clase en un campus desconocido.
 How is he/she behaving and how is he/she doing the observed actions/behaviors?
@@ -42,7 +42,7 @@ Why is he/she doing that (in such a particular way)?
 Who is involved in the situation?
 -	Situación: El estudiante de primer semestre y otros estudiantes que lo ayudan dándole indicaciones o que pudieron pasar por la misma situación en el pasado.
 
-###Insight 2:
+### Insight 2:
 What is somebody doing in a particular situation?
 -	Situación: Un estudiante deambula por el campus en busca de un lugar tranquilo para estudiar.
 How is he/she behaving and how is he/she doing the observed actions/behaviors?
@@ -52,7 +52,7 @@ Why is he/she doing that (in such a particular way)?
 Who is involved in the situation?
 -	Situación: El estudiante que busca un lugar para estudiar y otros compañeros con las mismas intenciones.
 
-###Insight 3:
+### Insight 3:
 What is somebody doing in a particular situation?
 -	Situación: Un estudiante explora diferentes opciones de comida en el campus, busca restaurantes con un buen ambiente y con un menú que tenga sus preferencias gastronómicas.
 How is he/she behaving and how is he/she doing the observed actions/behaviors?
@@ -62,7 +62,7 @@ Why is he/she doing that (in such a particular way)?
 Who is involved in the situation?
 -	Situación: El estudiante que busca un lugar para comer y otros compañeros con preferencias gastronómicas similares.
 
-###Insight 4:
+### Insight 4:
 What is somebody doing in a particular situation?
 -	Situación: Un estudiante busca folletos sobre eventos en el campus con el fin de socializar.
 How is he/she behaving and how is he/she doing the observed actions/behaviors?
