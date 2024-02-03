@@ -21,3 +21,24 @@ Technique: open-ended question.
 Answer: Not that I remember, no. It was a long time ago, very long time ago, but, nothing comes to mind in that regard, I only remember it as a pleasant thing.
 Purpose: expand into her experience.
 Technique: open-ended question.
+### 6. Was there anything that the service lacked?
+Answer: Uf... the thing is, if you ask me that, it was more than fifteen years ago, so, well, I don't remember much, but-[...] No... evidently, those were very favorable conditions. But no, I couldn't tell. I think maybe these are a bit long, so, it's like a slow death, so, I think they have to do it quickly, maybe that's what I remember; it's a long, long process and one just snaps.
+Purpose: expand into her experience trying to find deficiencies in the (not so) current service that can be solved.
+Technique: open-ended question.
+### 7. [...] and could time vary? ¿Someome takes a little more or a little less time?
+Answer: Yes, it depends on the services and accompaniments that will be given. I think there are various types of plans on that, right?
+Purpose: go in depth in the deficiency mentioned in the previous question.
+Technique: question based on previous answers, leading into an aspect of the service.
+### 8. [...] I suppose you had it in person, right? [Mhm] So you had to go, maybe a bit of psychology, ...
+Answer: Yes, well, it was a long time ago as I'm telling you, modern applications didn't exist back then, virtualization much less, remote things much less, so it was absolutely in person. It was interesting because it was a pleasant environment, and there was a lot of connection with other people, so, in general it was nice.
+Purpose: expand into her experience.
+Technique: direct question with some leading ideas.
+### 9. So, you have a positive image of the in person factor, the face-to-face, right?
+Answer: Yes.
+Purpose: confirm her concept of in person.
+Technique: direct question with leading idea.
+### 10. Do you believe its necesary? Fundamental?
+Answer: I don't know if fundamental and necessary, but I think its a positive aspect.
+Purpose: go in depth regarding her opinion previously expressed
+Technique: direct question.
+### 
