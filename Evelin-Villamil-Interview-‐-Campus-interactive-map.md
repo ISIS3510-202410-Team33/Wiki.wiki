@@ -68,7 +68,7 @@
 **Who** is involved in the situation?
 -	El estudiante de primer semestre y otros estudiantes que lo ayudan dándole indicaciones o que pudieron pasar por la misma situación en el pasado.
 
-#### Insight 2:
+#### <ins>Insight 2:</ins>
 
 **What** is somebody doing in a particular situation?
 -	Un estudiante deambula por el campus en busca de un lugar tranquilo para estudiar.
@@ -82,7 +82,7 @@
 **Who** is involved in the situation?
 -	El estudiante que busca un lugar para estudiar y otros compañeros con las mismas intenciones.
 
-#### Insight 3:
+#### <ins>Insight 3:</ins>
 
 **What** is somebody doing in a particular situation?
 -	Un estudiante explora diferentes opciones de comida en el campus, busca restaurantes con un buen ambiente y con un menú que tenga sus preferencias gastronómicas.
@@ -96,7 +96,7 @@
 **Who** is involved in the situation?
 -	El estudiante que busca un lugar para comer y otros compañeros con preferencias gastronómicas similares.
 
-#### Insight 4:
+#### <ins>Insight 4:</ins>
 
 **What** is somebody doing in a particular situation?
 -	Un estudiante busca folletos sobre eventos en el campus con el fin de socializar.
