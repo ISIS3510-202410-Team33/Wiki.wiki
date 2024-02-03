@@ -1,5 +1,5 @@
 # Audio Full Interview Link
-* [Descargar entrevista](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Jonathan%20Obed%20Cabanzo%20Certuche/Entrevista%20Obed%20Cabanzo.mp3)
+* [Download interview](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Jonathan%20Obed%20Cabanzo%20Certuche/Entrevista%20Obed%20Cabanzo.mp3)
 
 # Transcript (questions + purpose)
 
