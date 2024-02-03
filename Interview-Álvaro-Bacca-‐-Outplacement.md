@@ -38,7 +38,30 @@ Answer: Yes.
 Purpose: confirm her concept of in person.
 Technique: direct question with leading idea.
 ### 10. Do you believe its necesary? Fundamental?
-Answer: I don't know if fundamental and necessary, but I think its a positive aspect.
-Purpose: go in depth regarding her opinion previously expressed
+Answer: I don't know if fundamental and necessary, but I think its a positive aspect. [...] I believe that nowadays it might serve the same effect thanks to the fact that we've become used to videocalls, we've become used to remote stuff, so I think now it would work well.
+Purpose: go in depth regarding her opinion previously expressed.
 Technique: direct question.
-### 
+### 11.  What about a videocall? Would it have the same effect?
+Answer: One-on-one sessions would work; group sessions wouldn't
+Purpose: propose an alternative and evaluate it.
+Technique: direct question.
+### 12. Hybrids in which sense?
+Answer: Those where some are present and some are not.
+Purpose: clarification regarding a previous answer.
+Technique: direction clarifying question.
+### 13. How did you feel about the precision of the service? Did you feel it was a pleasant experience, or were you more apathic?
+Answer: I believe that the majority of human beings are apathic to all things in life, but once we're there, we understand it has its positive aspects. So, sometimes those things in life have to be obligatory in order to break the stigma and start and notice that it really works.
+Purpose: identify feeling regarding personalization of the current product.
+Technique: direct question.
+### 14. What do you think of the costs of these services? I don't know if you have them in mind...
+Answer: No, I don't know about them.
+Purpose: expand into her experience.
+Technique: open-ended question regarding a specific topic.
+### 15. Any alternative that comes to mind regarding this type of services? If it weren't for outplacement, would there be something that would help you in a peaceful exit?
+Anser: I think that what worries people is compensation. The economic aspect is a big relief so, sometimes you might prefer a 6-month outplacement or a 1-month outplacement and whatever was going to be spent on paying someone [outplacement company] is given to you. Maybe in that moment, because of the particular situation one might prefer something shorter with a bigger compensation.
+### 16. So, circumstances have a significant weight?
+Answer: Of course, because when a person tells you "you're leaving" one starts to count the pennies, right? Of couse, its important to be able to redo your CV, redo the accompaniment, all that, but its a necessity that exists in that moment.
+Purpose: confirm previous answer and get more insight into what goes through a person's mind in those circumstances.
+Technique: direct question with a rhetoric-tone.
+### 17. [After mentioning outplacement through a mobile app] What do you think of the idea?
+Answer: 
