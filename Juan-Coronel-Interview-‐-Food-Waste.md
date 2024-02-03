@@ -1,5 +1,5 @@
 ### Audio Full Interview Link
-* [Descargar entrevista](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Juan%20Esteban%20Coronel%20Yela/Entrevista%20Juan%20Coronel.mp3)
+* [Download interview](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Juan%20Esteban%20Coronel%20Yela/Entrevista%20Juan%20Coronel.mp3)
 
 ### Transcript (questions + purpose)
 Entrevistador: Primero, ¿podrías darnos tu nombre, tu información y a qué te dedicas? Por favor.
