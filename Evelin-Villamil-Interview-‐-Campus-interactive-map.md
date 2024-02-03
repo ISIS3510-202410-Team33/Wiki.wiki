@@ -9,7 +9,7 @@ Entrevistador: ¿Te gustaría participar en una pequeña entrevista el día de h
 
 Entrevistador: ¿Podrías decirme tú nombre, edad, carrera y semestre?
 > * **Propósito: Obtener información básica sobre el entrevistado.**
-> * **Técnica: Pregunta compuesta y cerrada porque aborda varios aspectos a la vez y busca respuestas específicas sobre información personal del entrevistado.
+> * **Técnica: Pregunta compuesta y cerrada porque aborda varios aspectos a la vez y busca respuestas específicas sobre información personal del entrevistado.**
 
 Entrevistador: ¿Cómo te ha ido esta primera semana?
 > * **Propósito: Explorar la experiencia reciente del entrevistado.**
@@ -25,7 +25,7 @@ Entrevistador: Además, los estudiantes suelen hacer bromas a los primíparos so
 
 Entrevistador: ¿Crees que una aplicación de mapa interactivo podría haber hecho las cosas más fáciles para ti?
 > * **Propósito: Obtener la opinión del entrevistador sobre la utilidad de la aplicación.**
-> * **Técnica: Pregunta hipotética porque plantea una situación imaginaria para evaluar la opinión del entrevistado sobre la utilidad de la aplicación.
+> * **Técnica: Pregunta hipotética porque plantea una situación imaginaria para evaluar la opinión del entrevistado sobre la utilidad de la aplicación.**
 
 Entrevistador: Aparte de las ubicaciones de los edificios, ¿hay algo más que piensas que sería útil tener en una aplicación como esta?
 > * **Propósito: Explorar posibles características adicionales que podrían mejorar la utilidad de la aplicación.**
@@ -50,6 +50,7 @@ Entrevistador: ¿Hubo áreas especificas en el campus que te resultaron confusas
 Entrevistador: En general, ¿crees que una aplicación así sería una buena inversión para mejorar la experiencia de los estudiantes en el campus?
 > * **Propósitos: Obtener la opinión general del entrevistado sobre los beneficios que podría tener la aplicación propuesta.**
 > * **Técnica: Pregunta de evaluación porque busca conocer la opinión general sobre el entrevistado sobre la utilidad y beneficios potenciales de la aplicación propuesta.**
+
 
 ### INSIGHTS
 
