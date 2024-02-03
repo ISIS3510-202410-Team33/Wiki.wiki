@@ -46,3 +46,44 @@ Entrevistador: Okey, agradezco mucho tu tiempo y pues estas son todas las pregun
 * Who is involved in the situation?
 >Valentina Lizarazo, a student of Languages and Culture at the Universidad de los Andes, is 21 years old and is currently taking her last semester.
 
+## Insight 2
+
+* What is somebody doing in a particular situation?
+>Valentina actively participates in the book exchange culture within her apartment community, organizing events and contributing to the circulation of language books among her peers.
+
+* How is he/she behaving and how is he/she doing the observed actions/behaviors?
+> Valentina engages in a collaborative approach to resource sharing within her students community, particularly with language books, through activities like book exchanges, loan events, sales, and even donations.
+
+* Why is he/she doing that (in such a particular way)?
+>Valentina recognizes the value of collaborative resource sharing and sees it as an effective way to extend the utility of books that are no longer in immediate use. This practice aligns with her belief in collective knowledge construction.
+
+* Who is involved in the situation?
+>Valentina, along with her student's community, actively participates in book exchange activities, fostering a sense of community and resource sharing.
+
+## Insight 3
+
+* What is somebody doing in a particular situation?
+>In her first semesters, Valentina primarily used notebooks, notepads and planners to take notes. However, by her eighth semester, she has adopted a more digital approach, using her Tablet to take notes and borrowed computers from the university for assignments.
+
+* How is he/she behaving and how is he/she doing the observed actions/behaviors?
+> Valentina has evolved in her study method, transitioning from a predominantly written approach in notebooks to a more digital one. She also shows a hands-on approach by using available resources, such as borrowed computers from the university due to the lack of one of her own.
+
+* Why is he/she doing that (in such a particular way)?
+>The transition to a more digital approach may be due to the convenience and accessibility of electronic devices. The use of borrowed computers suggests an adaptation to the circumstances and the need to take advantage of available resources.
+
+* Who is involved in the situation?
+>Valentina, who now uses mainly electronic media because of their ease of use and versatility.
+
+## Insight 4
+
+* What is somebody doing in a particular situation?
+>Valentina at the end of her first semesters collected all the physical material such as notebooks and printed materials and recycled them. 
+
+* How is he/she behaving and how is he/she doing the observed actions/behaviors?
+> Valentina is showing organized and sustainable behavior in relation to her study materials. She is digitizing and saving her notes at the end of each semester, in addition to recycling notebooks and printed materials. Your action demonstrates a concern for responsible resource and waste management.
+
+* Why is he/she doing that (in such a particular way)?
+>Valentina is acting in this way, especially by recycling and digitizing her notes, as part of a conscious approach to sustainability and efficiency. Her preference for the use of technology and careful management of materials suggests an adaptation to more modern and sustainable practices in her study process.
+
+* Who is involved in the situation?
+>Valentina, who used to digitize all the information recorded in her notes and recycled all the physical material that was no longer useful.
