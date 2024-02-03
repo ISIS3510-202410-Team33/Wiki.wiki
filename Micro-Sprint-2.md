@@ -11,7 +11,7 @@
 * [Juan Coronel Interview - Food Waste](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Entrevista-Juan-Coronel-%E2%80%90-Food-Waste)
 * [Santiago Forero Interview - University Marketplace](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Entrevista-Santiago-Forero-%E2%80%90-University-Marketplace)
 * [Daniel Vargas Interview - Campus interactive map](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Daniel-Vargas-Interview-%E2%80%90-Campus-interactive-map)
-* [Jonathan Obed Cabanzo Certuche - University marketplace application] (https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Obed-Cabanzo-Interview--%E2%80%90-University-Marketplace-Application)
+* [Jonathan Obed Cabanzo Certuche - University marketplace application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Obed-Cabanzo-Interview--%E2%80%90-University-Marketplace-Application)
 
 ### 3. Interview Summaries:
 * **Interview Summary:** 
