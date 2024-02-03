@@ -71,14 +71,22 @@ Technique: open-ended question with context.
 # Key Insights
 ## Insight 1
 **Who**: recently fired people that use an outplacement service.
+
 **What**: value in-person meetings.
+
 **How**: by assisting to in-person outplacement sessions.
+
 **Why**: it provides a valuable experience, for instance, through networking.
+
 ## Insight 2
 **Who**: recently fired people that worked remotely, live far away or have difficulties moving in a city. 
+
 **What**: value flexibility in an outplacement service.
+
 **How**: by choosing virtual options like videocalls instead of in-person meetings.
+
 **Why**: the pandemic, the evolution of internet communications and the new focus on free time and comfortability makes virtual outplacement services more attractive than before.
+
 ## Insight 3
 
 ## Insight 4
