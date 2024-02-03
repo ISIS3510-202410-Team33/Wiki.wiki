@@ -67,3 +67,18 @@ Technique: direct question with a rhetoric-tone.
 Answer: I think it's what there is now, I think we are heading towards that in everyting, so, it might sound a bit weird but I think it is what's there, everything is too technological, application-centered, everyone is fixed on their phones, and with the day-to-day complications, moving around the city and all of that, y think that portability, to frame it that way, offers much more, can be more attractive, more interesting than in person.
 Purpose: get an opinion on a vague idea of the solution and one of its key aspects.
 Technique: open-ended question with context.
+
+# Key Insights
+## Insight 1
+**Who**: recently fired people that use an outplacement service.
+**What**: value in-person meetings.
+**How**: by assisting to in-person outplacement sessions.
+**Why**: it provides a valuable experience, for instance, through networking.
+## Insight 2
+**Who**: recently fired people that worked remotely, live far away or have difficulties moving in a city. 
+**What**: value flexibility in an outplacement service.
+**How**: by choosing virtual options like videocalls instead of in-person meetings.
+**Why**: the pandemic, the evolution of internet communications and the new focus on free time and comfortability makes virtual outplacement services more attractive than before.
+## Insight 3
+
+## Insight 4
