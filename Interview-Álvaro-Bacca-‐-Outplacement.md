@@ -64,4 +64,6 @@ Answer: Of course, because when a person tells you "you're leaving" one starts t
 Purpose: confirm previous answer and get more insight into what goes through a person's mind in those circumstances.
 Technique: direct question with a rhetoric-tone.
 ### 17. [After mentioning outplacement through a mobile app] What do you think of the idea?
-Answer: 
+Answer: I think it's what there is now, I think we are heading towards that in everyting, so, it might sound a bit weird but I think it is what's there, everything is too technological, application-centered, everyone is fixed on their phones, and with the day-to-day complications, moving around the city and all of that, y think that portability, to frame it that way, offers much more, can be more attractive, more interesting than in person.
+Purpose: get an opinion on a vague idea of the solution and one of its key aspects.
+Technique: open-ended question with context.
