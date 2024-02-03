@@ -28,3 +28,4 @@
 * [Brainstorming process](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/BrainStorming-Process)
 
 ### 7. Prototype (blueprint):
+* [Link to prototype video](https://youtu.be/QK8QXQvql34)
