@@ -64,7 +64,7 @@ Assign responsibilities to team members for further exploration or research.
 * Establish a feedback loop where team members can provide ongoing input and suggestions.
 Schedule regular check-ins to discuss progress and address any emerging challenges.
 
-### 12. convergence process
+### 12. Convergence process
 
 * The following consolidated idea is the result of a convergence process aimed at determining the most suitable solution:
 
