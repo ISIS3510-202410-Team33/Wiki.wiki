@@ -22,10 +22,10 @@
 * All insights can be accessed through the dedicated interview page for each member, situated within the [interviews section](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Micro-Sprint-2#2-interviews).
 
 ### 5. Journey Maps:
-* [Link to Journey Maps](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Journey-Maps)
+* [Link to Journey Maps page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Journey-Maps)
 
 ### 6. Brainstorming:
-* [Brainstorming process](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/BrainStorming-Process)
+* [Link to Brainstorming process page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/BrainStorming-Process)
 
 ### 7. Prototype (blueprint):
-* [Link to prototype video](https://youtu.be/QK8QXQvql34)
+* [Link to prototype video page](https://youtu.be/QK8QXQvql34)
