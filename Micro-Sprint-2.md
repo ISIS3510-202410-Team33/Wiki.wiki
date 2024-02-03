@@ -13,6 +13,7 @@
 * [Daniel Vargas Interview - Campus interactive map](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Daniel-Vargas-Interview-%E2%80%90-Campus-interactive-map)
 * [Obed Cabanzo Interview - University marketplace application](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Obed-Cabanzo-Interview--%E2%80%90-University-Marketplace-Application)
 * [Evelin Villamil Interview - Campus interactive map](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Evelin-Villamil-Interview-%E2%80%90-Campus-interactive-map)
+* [Alvaro Bacca Interview ‐ Outplacement](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Interview-%C3%81lvaro-Bacca-%E2%80%90-Outplacement)
 
 ### 3. Interview Summaries:
 * **Interview Summary:** [Download Summary](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Audio/Interview%20Summary.mp3)
@@ -28,4 +29,4 @@
 * [Link to Brainstorming process page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/BrainStorming-Process)
 
 ### 7. Prototype (blueprint):
-* [Link to prototype video page](https://youtu.be/QK8QXQvql34)
+* [Link to prototype video page](https://youtu.be/ZqWVYFvAdQQ)
