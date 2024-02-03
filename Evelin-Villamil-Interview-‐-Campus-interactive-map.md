@@ -54,7 +54,7 @@
 
 ### INSIGHTS
 
-#### Insight 1: 
+<ins>#### Insight 1:</ins>
 
 **What** is somebody doing in a particular situation?
 -	Un estudiante de primer semestre busca desesperadamente su próxima clase en un campus desconocido.
