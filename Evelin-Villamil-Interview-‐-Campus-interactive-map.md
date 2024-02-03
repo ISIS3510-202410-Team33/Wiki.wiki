@@ -2,33 +2,54 @@
 * [Descargar entrevista](https://github.com/ISIS3510-202410-Team33/Wiki/raw/main/Evelin%20Vanessa%20Villamil/Entrevista%20Evelin%20Villamil.mp3)
 
 ### Transcript (questions + purpose)
-Entrevistador: ¡Hola! ¿Te gustaría participar en una pequeña entrevista el día de hoy? 
 
-Entrevistador: De acuerdo, gracias por tomarte el tiempo para hablar conmigo. ¿Podrías decirme tú nombre, edad, carrera y semestre?
+Entrevistador: ¿Te gustaría participar en una pequeña entrevista el día de hoy? 
+> * **Propósito: Invitar al estudiante a participar en la entrevista.**
+> * **Técnica: Pregunta abierta para invitar al entrevistado a expresar su intención de participar.**
 
-Entrevistador: Oh que interesante. ¿Cómo te ha ido esta primera semana?
+Entrevistador: ¿Podrías decirme tú nombre, edad, carrera y semestre?
+> * **Propósito: Obtener información básica sobre el entrevistado.**
+> * **Técnica: Pregunta compuesta y cerrada porque aborda varios aspectos a la vez y busca respuestas específicas sobre información personal del entrevistado.
 
-Entrevistador: ¡Entiendo completamente! Bueno, hablemos un poco sobre el campus de la Universidad. ¿Recuerdas cómo fue tu primer día presencial?
+Entrevistador: ¿Cómo te ha ido esta primera semana?
+> * **Propósito: Explorar la experiencia reciente del entrevistado.**
+> * **Técnica: Pregunta abierta para obtener una respuesta detallada sobre la experiencia del entrevistado en la primera semana del semestre actual.**
 
-Entrevistador: Eso es una experiencia bastante común acá. Además, los estudiantes suelen hacer bromas a los primíparos sobre la ubicación de las cosas. ¿Te paso algo parecido?
+Entrevistador: ¿Recuerdas cómo fue tu primer día presencial?
+> * **Propósito: Indagar sobre la experiencia inicial del entrevistado en el campus.**
+> * **Técnica: Pregunta abierta para dirigir la conversación hacía un evento específico y obtener detalles sobre la experiencia del entrevistado en su primer dia de universidad presencial.**
 
-Entrevistador: No te preocupes jaja, muchos pasaron por eso. ¿Crees que una aplicación de mapa interactivo podría haber hecho las cosas más fáciles para ti?
+Entrevistador: Además, los estudiantes suelen hacer bromas a los primíparos sobre la ubicación de las cosas. ¿Te paso algo parecido?
+> * **Propósito: Explorar aspectos humorísticos o anécdotas relacionadas con la integración al campus.**
+> * **Técnica: Pregunta de sondeo para explorar una experiencia específica y saber si el entrevistado ha pasado por situaciones similares.**
 
-Entrevistador: Totalmente de acuerdo jaja. Aparte de las ubicaciones de los edificios, ¿hay algo más que piensas que sería útil tener en una aplicación como esta?
+Entrevistador: ¿Crees que una aplicación de mapa interactivo podría haber hecho las cosas más fáciles para ti?
+> * **Propósito: Obtener la opinión del entrevistador sobre la utilidad de la aplicación.**
+> * **Técnica: Pregunta hipotética porque plantea una situación imaginaria para evaluar la opinión del entrevistado sobre la utilidad de la aplicación.
 
-Entrevistador: ¡Es una buena observación! ¿Y qué piensas sobre la idea de incluir reseñas de otros estudiantes sobre esos lugares para comer? ¿Te gustaría saber qué piensan los demás antes de decidir un lugar?
+Entrevistador: Aparte de las ubicaciones de los edificios, ¿hay algo más que piensas que sería útil tener en una aplicación como esta?
+> * **Propósito: Explorar posibles características adicionales que podrían mejorar la utilidad de la aplicación.**
+> * **Técnica: Pregunta abierta para invitar al entrevistado a ofrecer ideas adicionales para mejorar la aplicación propuesta.**
 
-Entrevistador: Eso tiene mucho sentido. También hemos pensado en la posibilidad de incluir información sobre eventos en el campus. ¿Crees que sería útil?
+Entrevistador: ¿Y qué piensas sobre la idea de incluir reseñas de otros estudiantes sobre esos lugares para comer? ¿Te gustaría saber qué piensan los demás antes de decidir un lugar?
+> * **Propósito: Evaluar si el entrevistado esta interesado en la retroalimentación de otros estudiantes.**
+> * **Técnica: Pregunta hipótetica porque plantea una situación imaginaria para evaluar la opinión del entrevistado en relación con la retroalimentación de otros estudiantes.**
 
-Entrevistador: Interesante. ¿Hay alguna otra característica que te gustaría ver en una aplicación cómo está?
+Entrevistador: También hemos pensado en la posibilidad de incluir información sobre eventos en el campus. ¿Crees que sería útil?
+> * **Propósito: Evaluar la percepción del entrevistado sobre la relevancia de la información sobre eventos.**
+> * **Técnica: Pregunta cerrada para obtener una respuesta específica sobre la percepción del entrevistado sobre la inclusión de información sobre eventos en la aplicación.**
 
-Entrevistador: Me parece una buena idea. Y bueno retomando un poco el tema de la navegación por el campus. Te quería preguntar ¿Qué recursos o métodos utilizabas inicialmente para navegar por la universidad?
+Entrevistador: ¿Qué recursos o métodos utilizabas inicialmente para navegar por la universidad?
+> * **Propósito: Obtener información sobre los métodos de navegación utilizados por el entrevistado.**
+> * **Técnica: Pregunta factual para obtener información concreta sobre los métodos de navegación utilizados por el entrevistado en el pasado.**
 
-Entrevistador: Ok. ¿Hubo áreas especificas en el campus que te resultaron confusas o difíciles de llegar ahí?
+Entrevistador: ¿Hubo áreas especificas en el campus que te resultaron confusas o difíciles de llegar ahí?
+> * **Propósito: Identificar posibles desafíos especificos de navegación en el campus.**
+> * **Técnica: Pregunta específica para identificar áreas particulares que puedan haber representado desafíos para el entrevistado.**
 
 Entrevistador: En general, ¿crees que una aplicación así sería una buena inversión para mejorar la experiencia de los estudiantes en el campus?
-
-Entrevistador: Perfecto Johan. ¡Agradezco que hayas compartido tu tiempo y perspectiva conmigo hoy! No cabe duda de que una aplicación como esta sería muy beneficiosa para la universidad.
+> * **Propósitos: Obtener la opinión general del entrevistado sobre los beneficios que podría tener la aplicación propuesta.**
+> * **Técnica: Pregunta de evaluación porque busca conocer la opinión general sobre el entrevistado sobre la utilidad y beneficios potenciales de la aplicación propuesta.**
 
 ### INSIGHTS
 
