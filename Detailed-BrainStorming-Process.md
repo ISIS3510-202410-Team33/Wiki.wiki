@@ -44,6 +44,11 @@ Time was dedicated to exploring different technologies that could be useful for 
 
 During this session, team members collaborated on creating sketches and prototypes of the map's user interface. Different designs and visual styles were explored to ensure an intuitive and appealing user experience. Aspects such as layout, user navigation, and accessibility were discussed.
 
+![Mockup1](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Mockup1.png?raw=true)
+![Mockup2](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Mockup2.png?raw=true)
+![Mockup3](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Mockup3.png?raw=true)
+![Mockup4](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Mockup4.png?raw=true)
+
 ## 9. Scenario Walkthroughs:
 
 Use scenarios were developed for the interactive campus map, helping to better understand user needs and expectations. Situations such as orientation for new students, campus event planning, and searching for specific services were considered. Discussions revolved around how the interactive map could meet these needs and facilitate users' daily activities.
@@ -56,6 +61,6 @@ The technical and operational feasibility of implementing different features and
 
 A list of actions was developed based on the discussions and decisions made during the previous stages. Some of these actions included further research on specific technologies, the development of technical documentation, and the planning of usability testing. Responsibilities were assigned to team members to ensure that each task was completed efficiently and timely.
 
-12. Convergence Process:
+## 12. Convergence Process:
 
 After considering all the ideas and discussing their feasibility, the team concluded that the most suitable solution was to develop a mobile application. This application would allow students to view a 3D model of the university campus and use GPS technology to find optimal routes to their desired destinations. This solution was considered to effectively address the challenges of campus navigation and provide an innovative and useful experience for users.
