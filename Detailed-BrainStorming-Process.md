@@ -30,4 +30,8 @@ We have chosen to classify the ideas generated in our brainstorming session into
 ![Miro Categ1](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Miro%20Categ1.png?raw=true)
 ![Miro Categ2](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Miro%20Categ2.png?raw=true)
 
+## 6. Prioritization Exercise:
 
+A discussion was held on the Miro board to collectively prioritize features and ideas. A voting system was used to allocate points to the most important or viable ideas. The opinions of all team members were taken into account, and a consensus was reached on the project's priorities.
+
+![Miro Best Ideas](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Miro%20Best%20Ideas.png?raw=true)
