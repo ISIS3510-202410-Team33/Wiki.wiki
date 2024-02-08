@@ -27,6 +27,8 @@ Team members collaborated to organize ideas into categories or similar themes on
 
 We have chosen to classify the ideas generated in our brainstorming session into three distinct categories, each identified by a unique color for better organization and understanding. The first category, represented by the color green, focuses on campus navigation and orientation, addressing aspects such as real-time GPS navigation, virtual tours, and augmented reality for precise guidance. The second category, identified by the color blue, centers on campus information and services, including customized maps, establishment opening hours, and study resources. Lastly, the third category, marked with the color purple, pertains to communication and community engagement, encompassing feedback systems, community events, and tools for interaction among students. This classification allows us to comprehensively address each aspect of the project, ensuring an optimal experience for users on campus.
 
+In addition to dividing the ideas into three categories that allowed for combining and complementing them, we developed on the " * [Decision process](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Decision-Process) " page of the wiki a divergence and convergence process that allowed us to reach a solution considering the problem and alternatives. In this process, ideas were divided into four categories: "The Rational Choice," "The Most Likely to Delight," "The Darling," and "The Long Shot." For more information, please visit the page.
+
 ![Miro Categ1](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Miro%20Categ1.png?raw=true)
 ![Miro Categ2](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Miro%20Categ2.png?raw=true)
 
