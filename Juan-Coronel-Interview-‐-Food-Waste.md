@@ -71,55 +71,56 @@ Técnica: Pregunta abierta para permitir comentarios finales o aportes adicional
 #### Insight 1:
 
 What is somebody doing in a particular situation?
-- Situación: En el hogar, las personas compran más alimentos de los necesarios y los tiran cuando se echan a perder.
+- Situation: In the household, people buy more food than they need and throw it away when it spoils.
 
 How is he/she behaving and how is he/she doing the observed actions/behaviors?
-- Situación: La acción de tirar alimentos parece automática, sin una pausa reflexiva.
+- Situation: The action of throwing away food seems automatic, without a reflective pause.
 
 Why is he/she doing that (in such a particular way)?
-- Situación: La falta de conciencia y planificación contribuye a esta acción, ya que las personas no consideran el impacto ambiental y económico del desperdicio.
+- Situation: Lack of awareness and planning contributes to this action, as people do not consider the environmental and economic impact of waste.
 
 Who is involved in the situation?
-- Situación: Todos en el hogar están involucrados, pero se observa especialmente en personas de diferentes edades.
+- Situation: Everyone in the household is involved, but it is especially seen in people of different ages.
 
 #### Insight 2:
 
 What is somebody doing in a particular situation?
-- Situación: En restaurantes, los comensales piden más comida de la que pueden consumir y dejan la mitad en el plato.
+- Situation: In restaurants, diners order more food than they can consume and leave half of it on the plate.
 
 How is he/she behaving and how is he/she doing the observed actions/behaviors?
-- Situación: La gente parece hacerlo sin pensar, como si fuera una costumbre aceptada.
+- Situation: People seem to do it without thinking, as if it is an accepted custom.
 
 Why is he/she doing that (in such a particular way)?
-- Situación: La falta de conciencia y la percepción de que la comida no está fresca contribuyen a este comportamiento.
+- Situation: Lack of awareness and the perception that the food is not fresh contribute to this behavior.
 
 Who is involved in the situation?
-- Situación: Comensales de diferentes edades participan en este comportamiento, pero los jóvenes son más propensos.
+- Situation: Diners of different ages engage in this behavior, but young people are more likely.
 
 #### Insight 3:
 
 What is somebody doing in a particular situation?
-- Situación: Falta de iniciativas comunitarias para abordar el desperdicio de alimentos.
+- Situation: Lack of community initiatives to address food waste.
 
 How is he/she behaving and how is he/she doing the observed actions/behaviors?
-- Situación: La comunidad parece no estar tomando medidas significativas para abordar el problema.
+- Situation: The community does not appear to be taking meaningful action to address the problem.
 
 Why is he/she doing that (in such a particular way)?
-- Situación: Puede deberse a la falta de conciencia colectiva o la percepción de que el problema no es prioritario.
+- Situation: May be due to lack of collective awareness or perception that the problem is not a priority.
 
 Who is involved in the situation?
-- Situación: La comunidad en su conjunto está involucrada, pero la falta de líderes o iniciativas específicas es evidente.
+- Situation: The community as a whole is involved, but the lack of specific leaders or initiatives is evident.
 
 #### Insight 4:
 
 What is somebody doing in a particular situation?
-- Situación: Falta de conocimiento sobre iniciativas existentes para reducir el desperdicio de alimentos en Bogotá.
+- Situation: Lack of knowledge about existing initiatives to reduce food waste in Bogotá.
 
 How is he/she behaving and how is he/she doing the observed actions/behaviors?
-- Situación: La falta de información sugiere una falta de conexión entre la población y las posibles soluciones.
+- Situation: Lack of information suggests a lack of connection between the population and possible solutions.
 
 Why is he/she doing that (in such a particular way)?
-- Situación: La falta de conciencia sobre las iniciativas puede deberse a una falta de divulgación o acceso a la información.
+- Situation: Lack of awareness of initiatives may be due to a lack of dissemination or access to information.
 
 Who is involved in the situation?
-- Situación: Toda la población está involucrada, pero la falta de comunicación efectiva juega un papel crucial en este escenario.
+- Situation: The entire population is involved, but lack of effective communication plays a crucial role in this scenario.
+
