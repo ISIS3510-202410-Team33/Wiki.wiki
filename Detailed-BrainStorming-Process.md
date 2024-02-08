@@ -35,3 +35,27 @@ We have chosen to classify the ideas generated in our brainstorming session into
 A discussion was held on the Miro board to collectively prioritize features and ideas. A voting system was used to allocate points to the most important or viable ideas. The opinions of all team members were taken into account, and a consensus was reached on the project's priorities.
 
 ![Miro Best Ideas](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/Miro%20Best%20Ideas.png?raw=true)
+
+## 7. Technology Exploration:
+
+Time was dedicated to exploring different technologies that could be useful for the interactive campus map project. Mobile app development tools, augmented reality platforms, real-time notification systems, among others, were investigated. 
+
+## 8. Design Thinking Session:
+
+During this session, team members collaborated on creating sketches and prototypes of the map's user interface. Different designs and visual styles were explored to ensure an intuitive and appealing user experience. Aspects such as layout, user navigation, and accessibility were discussed.
+
+## 9. Scenario Walkthroughs:
+
+Use scenarios were developed for the interactive campus map, helping to better understand user needs and expectations. Situations such as orientation for new students, campus event planning, and searching for specific services were considered. Discussions revolved around how the interactive map could meet these needs and facilitate users' daily activities.
+
+## 10. Feasibility Assessment:
+
+The technical and operational feasibility of implementing different features and technologies in the project was discussed. Factors such as cost, development time, resource availability, and technical complexity were evaluated. Potential challenges were identified, and strategies to mitigate them were discussed.
+
+## 11. Action Items and Responsibilities:
+
+A list of actions was developed based on the discussions and decisions made during the previous stages. Some of these actions included further research on specific technologies, the development of technical documentation, and the planning of usability testing. Responsibilities were assigned to team members to ensure that each task was completed efficiently and timely.
+
+12. Convergence Process:
+
+After considering all the ideas and discussing their feasibility, the team concluded that the most suitable solution was to develop a mobile application. This application would allow students to view a 3D model of the university campus and use GPS technology to find optimal routes to their desired destinations. This solution was considered to effectively address the challenges of campus navigation and provide an innovative and useful experience for users.
