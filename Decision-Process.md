@@ -15,6 +15,6 @@ In order to converge the ideas, we filtered them in 4 categories:
 * The long shot (Purple): The one that involve a great risk but equally great rewards if successful.
 
 
-![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/79651297/5ec8e0a1-9ef2-4644-aea5-64fff15bc595)
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/79651297/e134a79a-df6b-48c6-af61-a699a201a0bf)
 
 After completing the convergence process, we continued developing our ideas. For more information, please visit the page: [Detailed BrainStorming](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Detailed-BrainStorming-Process)
