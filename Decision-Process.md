@@ -9,9 +9,12 @@ Following the techniques taught in class, we started with a divergence process, 
 ## 2. Convergence Process
 
 In order to converge the ideas, we filtered them in 4 categories:
-* The rational choice (Yellow)
-* The most likely to delight (Red)
-* The darling (Blue)
-* The long shot (Purple)
+* The rational choice (Yellow): The one that seems more feasible and achivable. The one that adapts to the present conditions and the available resources.
+* The most likely to delight (Red): This is the people's favorite (or the one that they will engage the most)
+* The darling (Blue): This is the team's favorite. The one that we would like to do because of our personal preferences.
+* The long shot (Purple): The one that involve a great risk but equally great rewards if successful.
+
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/79651297/5ec8e0a1-9ef2-4644-aea5-64fff15bc595)
+
+After completing the convergence process, we continued developing our ideas. For more information, please visit the page: "Detailed BrainStorming[https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Detailed-BrainStorming-Process]"
