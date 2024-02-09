@@ -17,4 +17,4 @@ In order to converge the ideas, we filtered them in 4 categories:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/79651297/5ec8e0a1-9ef2-4644-aea5-64fff15bc595)
 
-After completing the convergence process, we continued developing our ideas. For more information, please visit the page: "Detailed BrainStorming[https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Detailed-BrainStorming-Process]"
+After completing the convergence process, we continued developing our ideas. For more information, please visit the page: [Detailed BrainStorming](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Detailed-BrainStorming-Process)
