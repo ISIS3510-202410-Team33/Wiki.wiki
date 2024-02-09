@@ -1,13 +1,13 @@
 # Micro Sprint 3
 
-## 1. Detailed BrainStorming process
+### 1. Detailed BrainStorming process
 * [Link to Detailed BrainStorming process page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Detailed-BrainStorming-Process)
 
-## 2. Decision process
+### 2. Decision process
 * [Link to Decision process page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Decision-Process)
 
-## 3. Empathy maps
+### 3. Empathy maps
 
-## 4. Personas
+### 4. Personas
 
-## 5. Solution description
+### 5. Solution description
