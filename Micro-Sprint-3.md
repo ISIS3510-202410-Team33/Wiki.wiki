@@ -12,7 +12,9 @@
 
 * [Link to Empathy Maps page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Empathy-Maps)
 
-### 4. Personas
+### 4. Client Personas
+
+* [Link to Client Personas](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Client-Personas)
 
 ### 5. Solution description
 
