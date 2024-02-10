@@ -10,6 +10,8 @@
 
 ### 3. Empathy maps
 
+* [Link to Empathy Maps page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Empathy-Maps)
+
 ### 4. Personas
 
 ### 5. Solution description
