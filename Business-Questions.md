@@ -59,6 +59,8 @@
 ## Type 3 - Features analysis:
 
 * Which features of the app are being used most frequently by users?
+> **New or deprecated/updated features**
+> * Add improvements of performance to the more used features 
 * Are there any underutilized features within the app?
 * What are the most common user journeys or workflows within the app?
 * How do user demographics and usage patterns vary across different features of the app?
