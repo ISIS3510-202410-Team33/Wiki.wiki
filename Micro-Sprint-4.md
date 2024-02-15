@@ -7,7 +7,7 @@ The University of Los Andes campus lacks a comprehensive and user-friendly wayfi
 To address the challenges faced by users navigating the University of Los Andes campus, we propose the development of an enhanced interactive map mobile app. This app will feature a user-friendly interface, providing detailed information on campus facilities, landmarks, and amenities. Users will be able to easily locate buildings, navigate campus routes, and discover points of interest, enhancing their overall experience on campus. Additionally, the app will include robust telemetry capabilities to track app performance, user behavior, and feedback, allowing the university to identify and address issues promptly. By leveraging data-driven insights, the university can continuously improve the app's functionality, usability, and user satisfaction, ensuring an optimal navigation experience for all campus visitors.
 
 ### 2. Analytics persona
-* 
+* [Link to Analytics Persona profile](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Analytics-Persona)
 
 ### 3. Problems-Alternative-Solutions (PAS)
 a
