@@ -8,11 +8,11 @@
 
 ### 3. Problems-Alternative-Solutions (PAS)
 
-* tbd
+* [Link to Problems-Alternative-Solutions (PAS) page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Problems-Alternative-Solutions-(PAS))
 
 ### 4. Context Canvas
 
-* tbd
+* [Link to Context Canvas page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Context-Canvas)
 
 ### 5. Business Questions (BQ)
 
@@ -20,4 +20,4 @@
 
 ### 6. VD Map
 
-* tbd
+* [Link to VD Map page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/VD-Map)
