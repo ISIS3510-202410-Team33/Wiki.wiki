@@ -1,6 +1,3 @@
-<html>
-<body>
-<!--StartFragment-->
 # PAS | PROBLEM | ALTERNATIVE | SOLUTIONS |
 -- | -- | -- | -- |
 1 | Newcomers often feel overwhelmed and disoriented when trying to locate specific buildings on campus. | Newcomers may rely on physical maps provided by the campus, ask for directions from passersby, or try to navigate using online maps that may not accurately reflect the campus layout or may be outdated. | We introduce a campus map application with a search function that allows users to easily locate buildings by name or code. Additionally, the app provides detailed directions from the user's current location to the desired building, ensuring accuracy and efficiency in navigation.  Our solution saves users time and reduces stress by offering precise directions, potentially saving them time by preventing wandering on wrong turns or detours. It also enhances their sense of confidence and independence as they navigate the campus with ease.|
@@ -15,7 +12,3 @@
 10 |   |   |   |
 11 |   |   |   |
 12 |   |   |   |
-
-<!--EndFragment-->
-</body>
-</html>
