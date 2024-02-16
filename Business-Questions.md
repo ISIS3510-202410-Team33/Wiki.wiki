@@ -46,11 +46,6 @@
 > * Enhance the visual appeal, usability, and intuitiveness of the app's design and layout.
 > * Gather feedback from users to identify areas for improvement in design and layout.
 
-* Which is the feature users use the most in the app? (TO ERASE)
-> **Experience improvement objective:**
-> * Identify the most frequently used feature within the map section of the application.
-> * Analyze user behavior and preferences to prioritize enhancements or optimizations for popular features.
-
 * How much time are the users saving by using the map and routes proposed by the app?
 > **Experience improvement objective:**
 > * Quantify the amount of time users save by utilizing the map and route functionalities of the application.
@@ -78,3 +73,11 @@
 
 * How do crash frequencies and performance issue impact user satisfaction and retention?
 * What improvements to user experience and feature set selection contribute to profitability?
+* Which features are most frequently used by users?
+> **Experience improvement objective:**
+> * Identify the most frequently used feature within the map section of the application.
+> * Analyze user behavior and preferences to prioritize enhancements or optimizations for popular features.
+* Which features are underused by users?
+> **Experience improvement objective:**
+> * Identify the least frequenty used feature within the map section of the application.
+> * Analyze user behavior and preferences to reconsider developments on insignificant features.
