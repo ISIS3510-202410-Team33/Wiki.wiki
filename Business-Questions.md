@@ -31,9 +31,13 @@
 
 ## Type 2 - Direct user experience improvement:
 
+* What are the most commonly used features among users throughout the day?
+> **Experience improvement objective:**
+> * We aim to offer our users intelligent feature recommendations that dynamically adjust to the prevailing trends in popular features throughout the day
+
 * What is the average time it takes for users to find and access specific features within the app?
 > **Experience improvement objective:**
-> * Improve the efficiency and ease of navigation within the app to help users quickly find and access desired locations or features.
+> * By showcasing to our users the minimal amount of time required to utilize certain features within our app, they will perceive themselves as saving time and consequently feel more motivated to engage with these features.
 > * Optimize search functionality and interface design to streamline user interactions.
 
 * How satisfied are users with the design and layout of the app?
@@ -42,8 +46,8 @@
 
 * How much time are the users saving by using the map and routes proposed by the app?
 > **Experience improvement objective:**
-> * Quantify the amount of time users save by utilizing the map and route functionalities of the application.
-> * Highlight the efficiency gains and benefits of using the app for navigation purposes.
+> * Provide users with direct value as they can quantify how much time of their day they are saving with the use or our app.
+> * Highlight to the users the efficiency gains and benefits of using the app for navigation purpose, increasing their satisfaction with the product. 
 
 ## Type 3 - Features analysis:
 
