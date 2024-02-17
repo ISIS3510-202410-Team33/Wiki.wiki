@@ -31,11 +31,6 @@
 
 ## Type 2 - Direct user experience improvement:
 
-* How frequently are users encountering errors or bugs while using the app?
-> **Experience improvement objective:**
-> * Minimize the frequency of errors or bugs encountered by users during app usage.
-> * Enhance app stability and reliability to reduce disruptions in user experience.
-
 * What is the average time it takes for users to find and access specific features within the app?
 > **Experience improvement objective:**
 > * Improve the efficiency and ease of navigation within the app to help users quickly find and access desired locations or features.
