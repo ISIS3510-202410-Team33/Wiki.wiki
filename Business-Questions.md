@@ -55,29 +55,50 @@
 
 * Which features are most frequently used by users?
 > **New or deprecated/updated features**
-> * Add improvements of performance to the more used features 
+> * Develop optimization methodologies to improve performance in the most used features. 
+> * Implement easy navigation methods to improve access to the most used functionalities. 
+
 * Which features are underused by the users?
+> **New or deprecated/updated features**
+> * Implement strategies to promote underused potential features through targeted notifications or incentives
+> * Eliminate features that are definitely not well received by users.  
+> * Integrate surveys within the app to gather feedback from users on features they find underutilized.
+
 * What are the most common user journeys or workflows within the app?
+> **New or deprecated/updated features**
+> * Identify patterns in the user's navigation to add functionalities that are correctly incorporated into the pattern.
+
 * How do user demographics and usage patterns correlate across different features of the app?
+> **New or deprecated/updated features**
+> * Utilize demographic data to provide personalized feature recommendations to users
+
 * What are the key performance indicators for each feature of the app?
+> **New or deprecated/updated features**
+> * Optimize the most power-hungry features taking into account the device type and version 
+
 
 ## Type 4 - Benefits from data:
 
 * How can user location data be used to identify popular sites on campus and provide personalized recommendations to users?
+>  **Purpose of the data**
+> * Utilize machine learning algorithms to analyze user preferences and suggest relevant locations or activities on campus.
+> * Create a heatmap visualization of user traffic to identify popular areas.
+
 * What insights can be gained from user behaviour data to optimize advertising strategies and target specific demographics?
+> * Implement user segmentation based on behavior data to target specific demographics with tailored advertisements.
+
 * What user data can be anonymized and sold to third-party companies for market research?
+> *  Develop a system for licensing anonymized user data to interested third-party companies while ensuring user privacy and compliance with data protection regulations.
+
 * How can the app's data analytics capabilites be used to identify emerging trends in user behaviour that may present new business opportunities? 
+> * Utilize predictive analytics to forecast future user behavior trends and identify potential business opportunities.
+> * Develop a dashboard to visualize and track key metrics related to user behavior trends.
+
 * How can improvements to the app's user experience and feature set contribute to the overall success and profitability of the business?
+> * Implement a system for collecting user feedback to identify areas for improvement in the app's user experience.
+> * Prioritize features based on user feedback and data analytics to enhance user satisfaction and retention.
 
 ## Type 5/*:
 
 * How do crash frequencies and performance issue impact user satisfaction and retention?
 * What improvements to user experience and feature set selection contribute to profitability?
-* Which features are most frequently used by users?
-> **Experience improvement objective:**
-> * Identify the most frequently used feature within the map section of the application.
-> * Analyze user behavior and preferences to prioritize enhancements or optimizations for popular features.
-* Which features are underused by users?
-> **Experience improvement objective:**
-> * Identify the least frequenty used feature within the map section of the application.
-> * Analyze user behavior and preferences to reconsider developments on insignificant features.
