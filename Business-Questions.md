@@ -43,6 +43,7 @@
 * How satisfied are users with the design and layout of the app?
 > **Experience improvement objective:**
 > * Enhance the visual appeal, usability, and intuitiveness of the app's design and layout.
+> * By showcasing users and prospects the favorable comments and reviews regarding our app's design and layout, they'll be encouraged to continue using the application.
 
 * How much time are the users saving by using the map and routes proposed by the app?
 > **Experience improvement objective:**
