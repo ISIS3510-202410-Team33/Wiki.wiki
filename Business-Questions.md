@@ -44,7 +44,6 @@
 * How satisfied are users with the design and layout of the app?
 > **Experience improvement objective:**
 > * Enhance the visual appeal, usability, and intuitiveness of the app's design and layout.
-> * Gather feedback from users to identify areas for improvement in design and layout.
 
 * How much time are the users saving by using the map and routes proposed by the app?
 > **Experience improvement objective:**
@@ -85,20 +84,30 @@
 > * Create a heatmap visualization of user traffic to identify popular areas.
 
 * What insights can be gained from user behaviour data to optimize advertising strategies and target specific demographics?
+>  **Purpose of the data**
 > * Implement user segmentation based on behavior data to target specific demographics with tailored advertisements.
 
 * What user data can be anonymized and sold to third-party companies for market research?
+>  **Purpose of the data**
 > *  Develop a system for licensing anonymized user data to interested third-party companies while ensuring user privacy and compliance with data protection regulations.
 
 * How can the app's data analytics capabilites be used to identify emerging trends in user behaviour that may present new business opportunities? 
+>  **Purpose of the data**
 > * Utilize predictive analytics to forecast future user behavior trends and identify potential business opportunities.
 > * Develop a dashboard to visualize and track key metrics related to user behavior trends.
 
 * How can improvements to the app's user experience and feature set contribute to the overall success and profitability of the business?
+>  **Purpose of the data**
 > * Implement a system for collecting user feedback to identify areas for improvement in the app's user experience.
 > * Prioritize features based on user feedback and data analytics to enhance user satisfaction and retention.
 
 ## Type 5/*:
 
 * How do crash frequencies and performance issue impact user satisfaction and retention?
+>  **Type 1 / Type 4**
+> * Make decisions on whether to allow the removal or upgrade of features that potentially affect crash metrics, their frequency and their impact on the user allows  
+
 * What improvements to user experience and feature set selection contribute to profitability?
+>  **Type 2 / Type 3 / Type 4 **
+> * Use data analytics to identify which functions contribute more or less to user satisfaction, engagement and retention.
+> * Streamline the user journey within the app by minimizing the number of steps required to access desired features or information.
