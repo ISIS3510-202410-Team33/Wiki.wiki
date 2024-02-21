@@ -9,7 +9,7 @@ To address the challenges faced by users navigating the University of Los Andes 
 ## 1.3. Revenue model
 The app will be supported through a subscription model. The customers will be universities that wish to provide their students with a pleasant and powerful navigation experience on campus. Moreover, subscriptions will vary according to the number of users that will be supported at a specific institution. For instance, a possible offer list could include the following subscription options: 500-1.000, 1.001-5.000, 5.001-20.000 or 20.001+ daily users.
 
-This revenue model was chosen as reassigning the cost to the university encourages users to use the app by removing the demotivating presence of ads. Furthermore, this model aligns with the universities' value proposal of giving a complete and enriching educational experience by putting a valuable tool at the students' disposition.
+This revenue model was chosen as reassigning the cost to the university encourages users to use the app by removing the demotivating presence of ads. Furthermore, this model aligns with the universities' value proposal of giving a complete and enriching educational experience by putting a valuable tool at the students' disposition. Moreover, the educational institutions also wins from being able to publish events and general information through the app, reaching more students.
 
 # 2. Problem through PAS
 # 3. Context canvas
