@@ -4,6 +4,8 @@
 
 ### 2. PAS Structures
 
+* [Link to the PAS Structures page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Problems-Alternative-Solutions-(PAS))
+
 ### 3. Context Canvas
 
 ### 4. Empathy Maps
