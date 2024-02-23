@@ -1,0 +1,23 @@
+1. Given that a third semester student wants to discover campus events, he enters the app and filters events by choosing a category and a range of dates, allowing users to find events and add them to their personal calendar. 
+
+2. Given that a master student searches for available study spots during a break between classes, he enters the app and allows it to track his location, and by searching on study space availability he finds real-time information of free spot near him, optimizing study session planning. 
+
+3. Given that an international exchange student who can't properly understand Spanish wants to find nearby restaurants that offer traditional Colombian cuisine, he opens the mobile app and navigates to the search feature. Using voice commands through his phone's microphone, he gives a clear description of the kind of restaurant he's looking for. The app then uses his input to filter nearby restaurants and presents him with a list of options serving traditional Colombian cuisine. This feature is essential because he's unable to ask locals for directions due to his lack of conversational abilities in Spanish. 
+
+4. Given that a disabled student needs to find accessibility routes to arrive at their next class within 10 minutes, they open the mobile app and select the "Accessibility Routes" feature. The app uses their current location and class schedule to calculate the fastest accessible route to their destination. The student can view step-by-step directions, including elevators, ramps, and accessible entrances. This feature is crucial for the student's timely arrival, ensuring they can navigate campus efficiently despite mobility challenges. 
+
+5. Given that a faculty member wants to organize a seminar series, she opens the app and navigates to the event creation feature. Using an intuitive interface, she inputs event details such as title, description, location, and dates. The app automatically generates a customizable event page with RSVP options, allowing the faculty member to promote the seminar series to students and colleagues. This feature streamlines the event organization process and enhances engagement with potential attendees. 
+
+6. Given that a prospective student is exploring campus amenities, she opens the app and accesses the virtual campus tour feature. Using immersive 360-degree photos and videos, she can virtually explore campus facilities, including classrooms, dormitories, and recreational areas. The app provides interactive annotations and descriptions for each location, giving the prospective student a realistic and informative preview of campus life. This feature enhances the recruitment process by offering an engaging and accessible way for prospective students to experience the campus environment remotely. 
+
+7. Given that a group of students want to organize a study group, they open the app and initiate a group study session. Using the app's collaboration feature, they invite classmates to join the study group and coordinate meeting times and locations. The app provides a shared calendar, file sharing capabilities, and discussion forums, allowing group members to collaborate effectively and stay organized. This feature facilitates peer-to-peer learning and enhances academic collaboration among students. 
+
+8. Given that an alumni association wants to organize a networking event, they open the app and access the alumni engagement feature. The app provides tools for alumni to connect with each other, RSVP to events, and access exclusive resources and opportunities. Additionally, the app facilitates communication between alumni and the university, allowing for targeted outreach and engagement initiatives. This feature strengthens alumni relationships and fosters a sense of community and loyalty among graduates. 
+
+9. Given a user wants to report an issue with a campus facility, they open the app and navigate to the reporting feature. The app allows users to select the type of issue, provide details, and attach photos if necessary. Once submitted, the report is sent to the appropriate campus maintenance department for review and resolution. This feature improves campus maintenance efficiency by streamlining the reporting process and facilitating timely resolution of issues. 
+
+10. Given that a group of students want to share their location with each other during a campus event, they open the app and access the location sharing feature. The app allows users to create a temporary group and share their real-time location with group members. This feature enhances social connectivity and facilitates meeting up with friends or classmates during campus events. 
+
+11. 
+
+12. 
