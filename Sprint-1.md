@@ -23,4 +23,8 @@
 
 ### 8. Functional Scenarios
 
+* [Link to the Functional Scenarios page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Functional-Scenarios)
+
 ### 9. Quality Scenarios
+
+* [Link to the Quality Scenarios page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Quality-Scenarios)
