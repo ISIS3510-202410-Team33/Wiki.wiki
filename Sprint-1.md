@@ -10,12 +10,17 @@
 
 * [Link to the Context Canvas page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Context-Canvas)
 
-### 4. Empathy Maps
+### 4. Personas
 
-### 5. Business Questions
+* [Link to the Context Canvas page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Prospective-&-Analytic-Personas)
 
-### 6. VD Map
 
-### 7. Functional Scenarios
+### 5. Empathy Maps
 
-### 8. Quality Scenarios
+### 6. Business Questions
+
+### 7. VD Map
+
+### 8. Functional Scenarios
+
+### 9. Quality Scenarios
