@@ -8,6 +8,8 @@
 
 ### 3. Context Canvas
 
+* [Link to the Context Canvas page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Context-Canvas)
+
 ### 4. Empathy Maps
 
 ### 5. Business Questions
