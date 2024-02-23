@@ -18,6 +18,6 @@
 
 **10.** Given that a group of students want to share their location with each other during a campus event, they open the app and access the location sharing feature. The app allows users to create a temporary group and share their real-time location with group members. This feature enhances social connectivity and facilitates meeting up with friends or classmates during campus events. 
 
-**11.**
+**11.** Given that a research team needs access to scholarly articles for their project, they open the app and utilize the integrated library resources feature. The app provides seamless access to the university library's digital catalog, allowing users to search for and access scholarly articles, journals, and research papers directly from their mobile devices. Users can also save articles for offline reading and organize them into personalized collections, enhancing research productivity and collaboration within the team.
 
-**12.**
+**12.** Given that a student organization wants to promote their upcoming fundraising event, they open the app and utilize the event promotion feature. The app allows them to create a promotional campaign for their event, including customizable posters, social media graphics, and email templates. They can target specific audience segments within the university community and schedule automated reminders to maximize attendance. Additionally, the app tracks engagement metrics such as RSVPs and ticket sales, providing valuable insights for future event planning and marketing strategies.
