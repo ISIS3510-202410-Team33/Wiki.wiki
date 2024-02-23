@@ -19,6 +19,8 @@
 
 ### 6. Business Questions
 
+* [Link to the Corrected Business Questions page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Corrected-Business-Questions)
+
 ### 7. VD Map
 
 ### 8. Functional Scenarios
