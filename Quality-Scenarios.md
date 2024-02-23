@@ -18,8 +18,8 @@
 
 **10.** Given a user wants to securely access the app’s features, the system implements robust security measures to protect user data and privacy. This includes encryption of data transmission, secure authentication mechanisms, and adherence to industry-standard security practices. The system regularly undergoes security audits and updates to address emerging threats and vulnerabilities.  
 
-**11.**
+**11.** Given a user is navigating through an area prone to natural disasters such as earthquakes or floods, the system integrates real-time hazard monitoring data. In the event of an imminent threat, the system automatically reroutes users to safer paths, providing evacuation routes and emergency shelters information to ensure user safety during crises.
 
-**12.**
+**12.** Given a user is exploring a foreign city where language barriers may exist, the system incorporates multilingual support for navigation instructions and point-of-interest information. It dynamically detects the user's preferred language settings or location and adjusts the app's interface accordingly, providing navigation guidance and relevant details in the user's chosen language to enhance their travel experience.
 
  
