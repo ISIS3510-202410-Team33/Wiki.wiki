@@ -109,6 +109,6 @@
 > * Make decisions on whether to allow the removal or upgrade of features that potentially affect crash metrics, their frequency and their impact on the user allows  
 
 * What improvements to user experience and feature set selection contribute to profitability?
->  **Type 2 / Type 3 / Type 4**
+>  **Type 3 / Type 4**
 > * Use data analytics to identify which functions contribute more or less to user satisfaction, engagement and retention.
 > * Streamline the user journey within the app by minimizing the number of steps required to access desired features or information.
