@@ -25,6 +25,8 @@
 
 ### 7. VD Map
 
+* [Link to the Corrected VD Map page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Corrected-VD-Map)
+
 ### 8. Functional Scenarios
 
 * [Link to the Functional Scenarios page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Functional-Scenarios)
