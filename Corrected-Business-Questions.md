@@ -31,21 +31,22 @@
 
 ## Type 2 - Direct user experience improvement:
 
-* Are there specific areas of the application that could benefit from performance improvements, such as faster loading times or increased stability during usage?
+* How long might it take me to reach the fourth floor of ML from the Civic Center if I'm in a wheelchair?
 > **Experience improvement objective:**
-> * Enhance overall user satisfaction and engagement by optimizing app performance to ensure smoother and more reliable functionality.
+> * Enhance accessibility information within the application to provide accurate estimates of travel times for users with mobility constraints, ensuring smoother navigation experiences.
 
-* How can we simplify the process of searching for buildings and classrooms within the application to make it quicker and easier for users to find their desired destination?
+* Which nearby restaurants best cater to my tastes and I haven't visited yet?
 > **Experience improvement objective:**
-> * Improve user efficiency and satisfaction by streamlining the building and classroom search process, enhancing the overall usability and navigation experience.
+> * Improve user satisfaction by offering personalized recommendations based on individual tastes and preferences, enhancing the overall dining experience for users.
 
-* How can we optimize the application's user interface to make it more accessible and user-friendly for people with disabilities or special needs?
+* What are the safest and most accessible alternative routes to reach the science building from the main parking lot, especially for wheelchair users or those with reduced mobility?
 > **Experience improvement objective:**
-> * Enhance inclusivity and accessibility by redesigning the user interface to accommodate diverse user needs and ensure a seamless experience for all users.
+> * Enhance the navigation experience by providing safe and accessible alternative route options, ensuring smooth arrivals to key destinations on campus.
 
-* In what ways could we personalize the application experience to provide relevant and timely information about events, activities, and services based on each user's interests and preferences?
+* Is there any weather condition that could hinder my arrival to my exam at building Q in a wheelchair, such as rain or hail?
 > **Experience improvement objective:**
-> * Increase user engagement and satisfaction by delivering personalized content and recommendations tailored to individual user preferences, enhancing the overall user experience and value proposition of the application.
+> * Increase user safety and preparedness by providing real-time weather updates and alerts within the application, ensuring users can navigate campus safely and effectively despite adverse weather conditions.
+
 
 ## Type 3 - Features analysis:
 
