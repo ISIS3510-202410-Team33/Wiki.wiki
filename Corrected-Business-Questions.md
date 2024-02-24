@@ -31,24 +31,21 @@
 
 ## Type 2 - Direct user experience improvement:
 
-* What are the most commonly used features among users throughout the day?
+* Are there specific areas of the application that could benefit from performance improvements, such as faster loading times or increased stability during usage?
 > **Experience improvement objective:**
-> * We aim to offer our users intelligent feature recommendations that dynamically adjust to the prevailing trends in popular features throughout the day
+> * Enhance overall user satisfaction and engagement by optimizing app performance to ensure smoother and more reliable functionality.
 
-* What is the average time it takes for users to find and access specific features within the app?
+* How can we simplify the process of searching for buildings and classrooms within the application to make it quicker and easier for users to find their desired destination?
 > **Experience improvement objective:**
-> * By showcasing to our users the minimal amount of time required to utilize certain features within our app, they will perceive themselves as saving time and consequently feel more motivated to engage with these features.
-> * Optimize search functionality and interface design to streamline user interactions.
+> * Improve user efficiency and satisfaction by streamlining the building and classroom search process, enhancing the overall usability and navigation experience.
 
-* How satisfied are users with the design and layout of the app?
+* How can we optimize the application's user interface to make it more accessible and user-friendly for people with disabilities or special needs?
 > **Experience improvement objective:**
-> * Enhance the visual appeal, usability, and intuitiveness of the app's design and layout.
-> * By showcasing users and prospects the favorable comments and reviews regarding our app's design and layout, they'll be encouraged to continue using the application.
+> * Enhance inclusivity and accessibility by redesigning the user interface to accommodate diverse user needs and ensure a seamless experience for all users.
 
-* How much time are the users saving by using the map and routes proposed by the app?
+* In what ways could we personalize the application experience to provide relevant and timely information about events, activities, and services based on each user's interests and preferences?
 > **Experience improvement objective:**
-> * Provide users with direct value as they can quantify how much time of their day they are saving with the use or our app.
-> * Highlight to the users the efficiency gains and benefits of using the app for navigation purpose, increasing their satisfaction with the product. 
+> * Increase user engagement and satisfaction by delivering personalized content and recommendations tailored to individual user preferences, enhancing the overall user experience and value proposition of the application.
 
 ## Type 3 - Features analysis:
 
