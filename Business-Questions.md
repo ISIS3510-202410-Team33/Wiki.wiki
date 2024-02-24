@@ -12,17 +12,17 @@
 > * Aggregate average launch time for all users within a specified period.
 
 
-* What was the percentage of users affected by stability issues on different operating systems and devices during the last month?
+* What are the operating systems and devices that suffered most from stability issues in the last month?
 > **Objective data:**
-> * Percentage of users affected by stability issues on each operating system.
-> * Distribution of stability issues by device type.
+> * Frequency and severity of stability issues (e.g., app freezes, crashes) experienced by users on different devices.
+> * Distribution of stability issues across various operating system versions.
 
 * What was the average time users spent at the app in the last month?
 > **Objective data:**
 > * Duration of each user session.
 > * Aggregate average session duration for all users within a specified period.
 
-* What is the number of users who have experienced connectivity issues while using the app in the last week?
+* How many users are experiencing connectivity issues while using the app in the last week?
 > **Objective data:**
 > * Number of users reporting connectivity issues.
 > * Types of connectivity issues encountered (e.g., network timeouts, server errors).
