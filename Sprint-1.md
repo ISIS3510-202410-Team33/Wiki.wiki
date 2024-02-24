@@ -38,3 +38,8 @@
 ### 10. Figma Application Mock-ups (Initial Draft)
 
 * [Link to Figma Design](https://www.figma.com/file/DEcFiwDIPI0shMc3ARsDrw/Moviles-33---UI%2FUX-mobile-app-design?type=design&node-id=0%3A1&mode=design&t=SdHAUEdVLCbkCqmF-1)
+
+
+### 11. Ethics Component
+
+* [Link to ethics component video](https://youtu.be/VSknS5XlfIM)
