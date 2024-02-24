@@ -1,1 +1,5 @@
--
+![](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/EmpathyMap1_Final.png)
+![](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/EmpathyMap2_Final.png)
+![](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/EmpathyMap3_Final.png)
+![](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/EmpathyMap4_Final.png)
+![](https://github.com/ISIS3510-202410-Team33/Wiki/blob/main/Fotos/EmpathyMap5_Final.png)
