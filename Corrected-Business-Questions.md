@@ -65,7 +65,7 @@
 > **New or deprecated/updated features**
 > * Improvements to the user interface to make the function more intuitive and easy to use.
 
-* Are there any features that users regularly request but are currently unavailable in the application?
+* What features do users regularly request but are currently unavailable in the application?
 > **New or deprecated/updated features**
 > * Development of the most requested features by users, such as integration of campus events calendars or the ability to reserve study rooms through the application.
 
