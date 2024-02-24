@@ -17,6 +17,8 @@
 
 ### 5. Empathy Maps
 
+*[Link to the Corrected Empathy Maps](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Corrected-Empathy-Maps)
+
 ### 6. Business Questions
 
 * [Link to the Corrected Business Questions page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Corrected-Business-Questions)
