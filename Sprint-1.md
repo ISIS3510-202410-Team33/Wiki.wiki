@@ -12,7 +12,7 @@
 
 ### 4. Personas
 
-* [Link to the Context Canvas page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Prospective-&-Analytic-Personas)
+* [Link to the Personas page](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Prospective-&-Analytic-Personas)
 
 
 ### 5. Empathy Maps
