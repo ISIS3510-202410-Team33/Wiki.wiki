@@ -31,3 +31,24 @@
 
   * Overall, the Lato font and its variants offer a combination of aesthetic appeal, readability, versatility, and brand consistency, making it an ideal choice for the UI/UX design of our app.
 
+* (iii) icons and images:
+
+  * We used skeomorphism type icons in order to give an atmosphere of elegance and modernity to the application. Regarding the images, we use the logos of each university, vector-based drawings and a design of a goose in skeomorphic format to give an image to the application's brand.
+
+* (iv) UI prototype:
+
+  * We choose to use skeuomorphism in our app design for the following reasons:
+
+  * Affordance: Skeuomorphic design provides visual cues and affordances that communicate functionality and interaction possibilities. By replicating the appearance and behavior of physical objects, such as buttons, sliders, and switches, skeuomorphic design enhances users' understanding of how to interact with interface elements.
+
+  * Realism and Depth: Skeuomorphic design techniques, such as textures, shadows, and gradients, add realism and depth to the app interface, enhancing its visual appeal and making it feel more tangible and immersive. This can help create a sense of craftsmanship and attention to detail, contributing to a more polished and professional appearance.
+
+  Overall, skeuomorphic design offers benefits in terms of usability, familiarity, emotional engagement, and visual appeal, making it a compelling choice for our app design.
+
+* (v) navigational patterns:
+
+  * Footer Navigation: Footer navigation places navigation links or menus at the bottom of the screen or page. It typically includes secondary navigation options or links to important pages, such as contact information, legal pages, or social media links.
+
+  * Breadcrumbs: Breadcrumbs display a hierarchical trail of links that indicates the user's current location within the product's navigational hierarchy. They help users understand their position within the product and provide a way to navigate back to previous levels or pages.
+
+  * Floating Action Button (FAB): FAB is a prominent, circular button that floats above the main content, usually positioned in the bottom right corner of the screen. It typically represents a primary action or feature of the product and provides quick access to it.
