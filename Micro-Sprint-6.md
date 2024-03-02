@@ -1,4 +1,8 @@
-## 1. a
+## 1. Value proposition
+
+CampusNav eliminates campus navigation challenges, ensuring students, faculty, staff, and visitors never miss a class or event again. Our precise directions and pinpoint accuracy guide users directly to their destinations, saving time and frustration. Beyond academics, CampusNav enhances campus life by recommending nearby restaurants, events, and gathering spots tailored to users' preferences.
+
+Unlike existing generic navigation apps, CampusNav offers tailored solutions specifically designed for university campuses. While generic apps may provide basic navigation, they lack the detailed campus-specific information and features necessary to optimize the campus experience fully. CampusNav's user-friendly interface, comprehensive campus data, and personalized recommendations set it apart, ensuring users have access to accurate and relevant information at their fingertips. Additionally, our focus on telemetry capabilities allows universities to gather valuable insights into app performance and user behavior, enabling continuous improvements and customization based on real-time feedback
 
 ## 2. Important aspects of the UI/UX design definitions
 
