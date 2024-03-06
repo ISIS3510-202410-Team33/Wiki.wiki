@@ -17,3 +17,9 @@
    - Contextual Insights and Analytics: CAS features can provide valuable insights into user behavior, preferences, and usage patterns by analyzing contextual information in real-time. These insights enable us to better understand user needs, optimize the app's features and content, and make data-driven decisions to improve the overall user experience. By leveraging contextual insights and analytics, we can continuously refine and enhance our solution, driving ongoing value for users and stakeholders.
 
 In summary, smart features and context-aware systems play integral roles in generating value for our solution by enhancing the user experience, increasing engagement and retention, improving efficiency and productivity, delivering personalized experiences, adapting to changing contexts, and providing valuable insights and analytics. By leveraging these capabilities effectively, we can differentiate our solution, meet user needs more effectively, and ultimately drive long-term success and satisfaction.
+
+### 2. Views design (Mockups)
+
+- The justification and definition of the UI design components are in the MS6 deliverable page. Below we attach the Figma view link to show the 12 mockups made (since we are 6 (X) students: 2X = 12).
+
+- [UI design (Mockups)](https://www.figma.com/file/DEcFiwDIPI0shMc3ARsDrw/Moviles-33---UI%2FUX-mobile-app-design?type=design&node-id=0%3A1&mode=design&t=tx2GH4rAXkhM8ZoQ-1)
