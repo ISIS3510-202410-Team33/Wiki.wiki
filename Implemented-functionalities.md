@@ -1,8 +1,8 @@
-1. Functionality that uses at least one sensor in the phone: Provide real-time weather updates and alerts within the application.
+1. Functionality that uses at least one sensor in the phone: GPS for real time update position tracker in the campus map as the user is exploring the campus sites.
 
 2. Functionality that answers type 2 questions: Enhance accessibility information within the application to provide accurate estimates of travel times for users with mobility constraints, ensuring smoother navigation experiences.
 
-3. Functionality that is context-aware: GPS for real time update position tracker in the campus map as the user is exploring the campus sites.
+3. Functionality that is context-aware: Provide real-time weather updates and alerts within the application.
 
 4. Functionality that is considered smart features: Utilize machine learning algorithms to analyze user preferences and suggest relevant locations or activities on campus.
 
