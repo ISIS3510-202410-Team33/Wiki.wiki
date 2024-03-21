@@ -4,8 +4,8 @@
 
 3. Functionality that is context-aware: Provide real-time weather updates and alerts within the application.
 
-4. Functionality that is considered smart features: Utilize machine learning algorithms to analyze user preferences and suggest relevant locations or activities on campus.
+4. Functionality that is considered smart features: Allows users to rate different locations around the campus and gives recommendations to the user based on popular and high rated locations. 
 
 5. Functionality that allows user authentication: Implement user authentication for personalized recommendations and saved preferences.
 
-6. Functionality that uses external services (connected to the backend): Develop a dashboard to visualize and track key metrics related to user behavior trends.
+6. Functionality that uses external services (connected to the backend): Develop a dashboard to visualize and track key metrics related to user behaviour trends.
