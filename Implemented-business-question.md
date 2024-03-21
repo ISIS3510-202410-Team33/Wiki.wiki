@@ -1,6 +1,6 @@
 1. What are the safest and most accessible alternative routes to reach a desired building from the main parking lot, particularly for wheelchair users or those with reduced mobility? (type 2).
 
-2. Is there any weather condition that could hinder my arrival to my exam at a desired building, given i'm in a wheelchair? (such as rain or hail) (type 2).
+2. Is there any weather condition that could hinder my arrival to my exam at a desired building? (such as rain or hail) (type 2).
 
 3. Which features are most frequently used by users? (type 1 + 3).
 
