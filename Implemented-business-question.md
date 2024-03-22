@@ -6,6 +6,6 @@
 
 4. Which campus amenities or facilities receive the highest user ratings or positive feedback? (type 2).
 
-5. Which areas of the campus experience the highest concentration of user activity during specific times of the day? (type 4).
+5. Which areas of the campus experience the highest concentration of user activity according to the usage of our app? (type 4).
 
 6. Which features present the most amount of crashes throughout the day, according to the crashlytics engine? (type 1 + 3)
