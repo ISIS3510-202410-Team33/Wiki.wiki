@@ -1,6 +1,6 @@
-1. What new locations around the campus could I be interested in based on my frequently visited areas? (type 2).
+1. What new locations around the campus could the user be interested in based on their frequently visited areas? (type 2).
 
-2. Is there any weather condition that could hinder my arrival to my exam at a desired building? (such as rain or hail) (type 2).
+2. Is there any weather condition that could hinder the user's arrival to their desired destination? (such as rain or hail) (type 2).
 
 3. Which features are most frequently used by users? (type 1 + 3).
 
