@@ -8,4 +8,4 @@
 
 5. Which areas of the campus experience the highest concentration of user activity during specific times of the day? (type 4).
 
-6. Which features crashes the most and are used the less by users? (type 1 + 3)
+6. Which features present the most amount of crashes throughout the day, according to the crashlytics engine? (type 1 + 3)
