@@ -2,7 +2,7 @@
 
 2. Is there any weather condition that could hinder the user's arrival to their desired destination? (such as rain or hail) (type 2).
 
-3. Which features are most frequently used by users and at what time of the day? (type 1 + 3).
+3. Which features are most frequently used by users, and what is the average usage time for each of them? (type 1 + 3).
 
 4. Which campus amenities or facilities receive the highest user ratings or positive feedback? (type 2).
 
