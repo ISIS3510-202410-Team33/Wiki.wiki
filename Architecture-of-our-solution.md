@@ -79,5 +79,5 @@ The provided UML diagram focuses on the MVVM architecture and core interaction p
 
 * Factory Pattern: This pattern promotes loose coupling by creating objects without directly specifying their class. It could be used to create different types of view models or data access objects based on user needs or context, improving code flexibility.
 
-*Decorator Design Pattern: This pattern dynamically adds or modifies functionalities of existing objects without subclassing. It could be used to extend the behavior of view components or data models at runtime, allowing for easy customization based on user preferences or application state.
+* Decorator Design Pattern: This pattern dynamically adds or modifies functionalities of existing objects without subclassing. It could be used to extend the behavior of view components or data models at runtime, allowing for easy customization based on user preferences or application state.
 
