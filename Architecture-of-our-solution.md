@@ -1,6 +1,8 @@
 ## Deployment diagram 
 ![Ventura-Software-Architecture - Deployment diagram](https://github.com/ISIS3510-202410-Team33/Wiki/assets/98629277/b7b37cd3-65dd-4f98-8f50-f892979b1ce8)
 
+**High quality version available [here](https://private-user-images.githubusercontent.com/98629277/316216962-b7b37cd3-65dd-4f98-8f50-f892979b1ce8.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTExNjk2MTYsIm5iZiI6MTcxMTE2OTMxNiwicGF0aCI6Ii85ODYyOTI3Ny8zMTYyMTY5NjItYjdiMzdjZDMtNjVkZC00Zjk4LThmNTAtZjg5Mjk3OWIxY2U4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAzMjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMzIzVDA0NDgzNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZhYjAzNDNkYWRjMzlmNjNhOGI2NWE0NTA4ZGExZGEzZDJiMmY1OTkxMzZhNTQ3NmQ0YTFjOGM3YTlmZGUyOGEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.MFFN3Mm8CwqL6NWrgJJaRRoIFMUjHJgwX4fpRbRIYig)**
+
 The goal of this architecture is to create a mobile application that can be deployed on two different platforms (Android and Flutter) while leveraging a shared backend for data storage, user management, and analytics.
 
 **Backend Service**
