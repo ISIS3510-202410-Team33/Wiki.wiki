@@ -49,13 +49,13 @@ Here are some additional benefits of this architecture, focusing on the quality 
 
 **High quality version available [here](https://private-user-images.githubusercontent.com/98629277/316217726-4440ed12-6fbe-4ff7-8a83-a7dd41887362.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTExNzExMjksIm5iZiI6MTcxMTE3MDgyOSwicGF0aCI6Ii85ODYyOTI3Ny8zMTYyMTc3MjYtNDQ0MGVkMTItNmZiZS00ZmY3LThhODMtYTdkZDQxODg3MzYyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAzMjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMzIzVDA1MTM0OVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNjZWIyZDk3NTM3ZjFlOGE0ZGJkM2Y0MzU3MmY5ZWI4ZjQyZDVlYzAxOWYwYzA3MTdjMTliNjkwNzNkYTkzNGYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.OVYFJf0JKM6sZwLghiRQW_yYYsmFqChQQhSEKqn5zCk)**
 
-The architecture leverages the Model-View-ViewModel (MVVM) design pattern to separate the concerns of the user interface (UI), business logic, and data. This separation offers several advantages including:
+The architecture leverages the Model-View-ViewModel (MVVM) design pattern to separate the concerns of the user interface (UI), business logic, and data. This separation offers several advantages, including:
 
-    Improved Maintainability:  The separation of concerns makes the code easier to understand, maintain, and test. Changes to the UI can be made without affecting the business logic, and vice versa.
+* Improved Maintainability:  The separation of concerns makes the code easier to understand, maintain, and test. Changes to the UI can be made without affecting the business logic, and vice versa.
 
-    Testability:  The ViewModel layer is independent of the UI framework, which makes it easier to write unit tests for the business logic.
+* Testability:  The ViewModel layer is independent of the UI framework, which makes it easier to write unit tests for the business logic.
 
-    Flexibility:  The MVVM pattern makes it easier to create a single codebase that can be used to develop applications for different platforms.
+* Flexibility:  The MVVM pattern makes it easier to create a single codebase that can be used to develop applications for different platforms.
 
 Here’s a breakdown of how each layer is implemented in the provided architecture:
 
