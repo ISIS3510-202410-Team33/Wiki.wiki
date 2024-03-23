@@ -8,4 +8,4 @@
 
 5. Functionality that allows user authentication: Implement user authentication for personalized recommendations and saved preferences.
 
-6. Functionality that uses external services (connected to the backend): Develop a dashboard to visualize and track key metrics related to user behaviour trends.
+6. Functionality that uses external services (connected to the backend): Retrieve all points of interest around the campus from the backend and list them in such a way that the user can view them and use the map on their device to navigate to any of these.
