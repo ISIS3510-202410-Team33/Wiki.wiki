@@ -10,10 +10,6 @@
 
 [[Design of analytics stack pipeline]]
 
-## Architecture of our solution:
+## Architecture of our solution + Rationale:
 
 [[Architecture of our solution]]
-
-## Rationale for our architectural design choices:
-
-[[Rationale for our architectural design choices]]
