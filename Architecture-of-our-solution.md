@@ -74,3 +74,10 @@ The diagram implements the following design patterns:
 * Facade Pattern:  An additional layer is the Facade Server for weather API access. This facade acts as an intermediary between the ViewModel and the specific weather API being used (OpenWeatherMap in this case). The facade provides a consistent interface for interacting with the weather API, regardless of the underlying implementation. This allows for easy replacement with a different weather API in the future without modifying the ViewModel layer.
 
 By leveraging these design patterns, the architecture creates a clean separation of concerns, which improves the maintainability, testability, and flexibility of the mobile application.
+
+The provided UML diagram focuses on the MVVM architecture and core interaction patterns. However, the final implementation does incorporate additional design patterns that could not be practically depicted within this diagram. Here are two such examples:
+
+* Factory Pattern: This pattern promotes loose coupling by creating objects without directly specifying their class. It could be used to create different types of view models or data access objects based on user needs or context, improving code flexibility.
+
+*Decorator Design Pattern: This pattern dynamically adds or modifies functionalities of existing objects without subclassing. It could be used to extend the behavior of view components or data models at runtime, allowing for easy customization based on user preferences or application state.
+
