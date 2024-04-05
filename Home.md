@@ -9,7 +9,7 @@
 | Juan Esteban Coronel Yela           | j.coronel@uniandes.edu.co         | JuanCoronel70    |
 | Evelin Vanessa Villamil Guerrero   | e.villamilg@uniandes.edu.co       | EvelinVillamil5  |
 | Jonathan Obed Cabanzo Certuche      | jo.cabanzo@uniandes.edu.co        | ObedCabanzo      |
-| Santiago Forero Gutierrez           | s.forerog@uniandes.edu.co         | Santfogu         |
+| Santiago Forero Gutierrez           | s.forerog2@uniandes.edu.co         | Santfogu         |
 
 
 ## Issues of interest:
