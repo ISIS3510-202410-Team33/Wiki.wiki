@@ -37,4 +37,15 @@
 * [Micro Sprint 5](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-5)
 * [Micro Sprint 6](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-6) 
 * [Micro Sprint 7](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-7)
+* [Micro Sprint 8](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-8)
 * [Sprint 2 Final Deliverable](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Sprint-2)
+
+
+#### Sprint 3:
+
+* [Micro Sprint 9](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-9)
+* [Micro Sprint 10](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-10) 
+* [Micro Sprint 11](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-11)
+* [Micro Sprint 12](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Micro-Sprint-12)
+* [Sprint 3 Final Deliverable](https://github.com/ISIS3510-202410-Team3/Wiki/wiki/Sprint-3)
+
