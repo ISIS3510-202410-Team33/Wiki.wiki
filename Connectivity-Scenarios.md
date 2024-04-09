@@ -58,7 +58,6 @@
 **Reasoning:** By downloading data related to campus locations and user preferences during app launch, the user can access personalized recommendations without waiting for additional data to be fetched. This strategy provides a seamless user experience, especially at the start of their interaction with the application.
 
 ---
-
 **Connectivity Scenario for feature 5. Functionality that allows user authentication: Implement user authentication for personalized recommendations and saved preferences.**
 
 **Data Handling Strategy:** Without Cache
@@ -70,9 +69,12 @@
 - **Frequency of data generation:** Authentication data remains constant unless the user modifies their credentials or preferences.
 - **Storage limits:** Authentication data is minimal and doesn't require local storage, reducing the need for caching.
 
-**Data Fetching Strategy:** Verification based
+**Data Fetching Strategy:** Pull
 
-**Reasoning:** Using verification-based data fetching allows the application to continuously verify the user's authentication status with the backend service. This ensures that the user remains authenticated to access personalized features and preferences while minimizing unnecessary data storage on the device.
+**Reasoning:** In a pull strategy, data is downloaded when the user requests it. Since user authentication typically requires an online connection, the pull strategy fits well as it ensures that authentication data is fetched when the user attempts to access personalized features. This strategy minimizes unnecessary data consumption and maintains the most up-to-date authentication status.
+
+**Additional Message:** When the user attempts to access personalized recommendations or preferences while offline, a message should be displayed indicating that updated recommendations cannot be provided without an internet connection. This message informs the user about the dependency on an online connection for accessing personalized features and encourages them to connect to the internet for the latest updates.
+
 
 ---
 
