@@ -60,7 +60,7 @@
 ---
 **Connectivity Scenario for feature 5. Functionality that allows user authentication: Implement user authentication for personalized recommendations and saved preferences.**
 
-**Data Handling Strategy:** Temporal cache, the app stores the user session and preferences/recommendations in local storage until it expires.
+**Data Handling Strategy:** permanent cache (with expiration time), the app stores the user session and preferences/recommendations in local storage until it expires.
 
 **Parameters to select data handling strategy:**
 - **First use of the app:** User authentication is necessary for accessing personalized features, but it doesn't require pre-existing data.
