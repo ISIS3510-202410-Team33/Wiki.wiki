@@ -60,18 +60,18 @@
 ---
 **Connectivity Scenario for feature 5. Functionality that allows user authentication: Implement user authentication for personalized recommendations and saved preferences.**
 
-**Data Handling Strategy:** Without Cache
+**Data Handling Strategy:** Temporal cache, the app stores the user session and preferences/recommendations in local storage until it expires.
 
 **Parameters to select data handling strategy:**
 - **First use of the app:** User authentication is necessary for accessing personalized features, but it doesn't require pre-existing data.
-- **Expected offline/online behavior:** User authentication typically requires an online connection to verify credentials and access personalized data.
-- **Data expiring policies:** User authentication data doesn't expire, as it remains valid until the user logs out or changes their credentials.
+- **Expected offline/online behaviour:** User authentication typically requires an online connection to verify credentials and access personalized data, but can still access as a guest.
+- **Data expiring policies:** User authentication data sessions and preferences are considered valid for 1 week.
 - **Frequency of data generation:** Authentication data remains constant unless the user modifies their credentials or preferences.
 - **Storage limits:** Authentication data is minimal and doesn't require local storage, reducing the need for caching.
 
-**Data Fetching Strategy:** Pull
+**Data Fetching Strategy:** Expiration police/Periodical
 
-**Reasoning:** In a pull strategy, data is downloaded when the user requests it. Since user authentication typically requires an online connection, the pull strategy fits well as it ensures that authentication data is fetched when the user attempts to access personalized features. This strategy minimizes unnecessary data consumption and maintains the most up-to-date authentication status.
+**Reasoning:** Since user authentication typically requires an online connection, the expiration police/Periodical strategy fits well as it ensures that the user's session will remain in cache and won't, ensuring the user can continue using the app offline with its customized recommendations until their sessions expires. This strategy minimizes unnecessary data consumption and maintains the most up-to-date authentication status.
 
 **Additional Message:** When the user attempts to access personalized recommendations or preferences while offline, a message should be displayed indicating that updated recommendations cannot be provided without an internet connection. This message informs the user about the dependency on an online connection for accessing personalized features and encourages them to connect to the internet for the latest updates.
 
