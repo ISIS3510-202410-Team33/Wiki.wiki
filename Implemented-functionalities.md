@@ -1,4 +1,4 @@
-1. Functionality that uses at least one sensor in the phone: GPS for real time update position tracker in the campus map as the user is exploring the campus sites.
+1. Functionality that uses at least one sensor in the phone: GPS for almost real-time update position tracker in the campus map as the user is exploring the campus sites (using refresh-based updating).
 
 2. Functionality that answers type 2 questions: Enhance accessibility information within the application to provide accurate estimates of travel times for users with mobility constraints, ensuring smoother navigation experiences.
 
