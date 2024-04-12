@@ -1,6 +1,6 @@
 ## Implemented business question:
 
-[[Business Questions]]
+[[Implemented business questions]]
 
 ## Implemented functionalities:
 
