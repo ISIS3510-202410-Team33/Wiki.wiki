@@ -13,3 +13,7 @@
 ## Architecture of our solution + Rationale:
 
 [[Architecture of our solution]]
+
+## Ethics Component
+
+[Ethics Component Video](https://youtu.be/kwMjxIZxNYw)
