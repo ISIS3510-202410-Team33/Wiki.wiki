@@ -23,5 +23,5 @@
 - The user, using the "Profile" button in the main page, can see his profile and his information in a detailed and eye-catching way.
 
 ### Feature #9:
-- New! The user can see his notifications given by the app using the "Notifications" logo in the main page of the application. The notifications include news, recommendations, and other interactions with the app or the campus itself.  
+- **-New!-** The user can see his notifications given by the app using the "Notifications" logo in the main page of the application. The notifications include news, recommendations, and other interactions with the app or the campus itself.  
 
