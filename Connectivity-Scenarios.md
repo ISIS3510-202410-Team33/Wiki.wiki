@@ -2,13 +2,13 @@
 
 ---
 
-**Connectivity Scenario for feature 1. Functionality that uses at least one sensor in the phone: GPS for real time update position tracker in the campus map as the user is exploring the campus sites.**
+### **Connectivity Scenario for feature 1. Functionality that uses at least one sensor in the phone: GPS for real time update position tracker in the campus map as the user is exploring the campus sites.**
 
 * This is an offline feature which relies only on the phone's GPS sensor, However, it must ensure proper redirection with connectivity check as recommended by the book in the section _Connectivity Antipatterns_ in chapter 10.
 
 ---
 
-**Connectivity Scenario for feature 2. Functionality that answers type 2 questions: Enhance accessibility information within the application to provide accurate estimates of travel times for users with mobility constraints, ensuring smoother navigation experiences.**
+### **Connectivity Scenario for feature 2. Functionality that answers type 2 questions: Enhance accessibility information within the application to provide accurate estimates of travel times for users with mobility constraints, ensuring smoother navigation experiences.**
 
 **Data Handling Strategy:** Permanent Cache
 
@@ -25,7 +25,7 @@
 
 ---
 
-**Connectivity Scenario for feature 3. Functionality that is context-aware: Provide real-time weather updates and alerts within the application.**
+### **Connectivity Scenario for feature 3. Functionality that is context-aware: Provide real-time weather updates and alerts within the application.**
 
 **Data Handling Strategy:** Temporal Cache
 
@@ -42,7 +42,7 @@
 
 ---
 
-**Connectivity Scenario for feature 4. Functionality that is considered smart features: Gives the user recommendation of different locations and stores around the campus based on the locations they frequent.**
+### **Connectivity Scenario for feature 4. Functionality that is considered smart features: Gives the user recommendation of different locations and stores around the campus based on the locations they frequent.**
 
 **Data Handling Strategy:** Permanent Cache
 
@@ -58,7 +58,7 @@
 **Reasoning:** By downloading data related to campus locations and user preferences during app launch, the user can access personalized recommendations without waiting for additional data to be fetched. This strategy provides a seamless user experience, especially at the start of their interaction with the application.
 
 ---
-**Connectivity Scenario for feature 5. Functionality that allows user authentication: Implement user authentication for personalized recommendations and saved preferences.**
+### **Connectivity Scenario for feature 5. Functionality that allows user authentication: Implement user authentication for personalized recommendations and saved preferences.**
 
 **Data Handling Strategy:** permanent cache (local storage), the app stores the user session, along with the preferences/recommendations in local storage until these expire.
 
@@ -78,7 +78,7 @@
 
 ---
 
-**Connectivity Scenario for feature 6. Functionality that uses external services (connected to the backend): Retrieve all points of interest around the campus from the backend and list them in such a way that the user can view them and use the map on their device to navigate to any of these.**
+### **Connectivity Scenario for feature 6. Functionality that uses external services (connected to the backend): Retrieve all points of interest around the campus from the backend and list them in such a way that the user can view them and use the map on their device to navigate to any of these.**
 
 **Data Handling Strategy:** Permanent Cache
 
