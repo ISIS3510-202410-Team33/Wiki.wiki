@@ -2,3 +2,6 @@
 
 
 [[Connectivity Scenarios]]
+
+## Business Questions:
+
