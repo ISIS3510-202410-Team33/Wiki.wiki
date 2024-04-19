@@ -1,5 +1,7 @@
 ## Implemented Features (Sprint 2 + Sprint 3):
 
+[[Implemented features]]
+
 ## Connectivity Scenarios:
 
 
