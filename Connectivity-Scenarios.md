@@ -1,4 +1,4 @@
-####  To ensure our app works smoothly even when users are offline, we've created a connectivity scenario for each of our features. This helps us avoid problems and make sure everything runs well for everyone using the app, whether they're online or not. 
+####  _To ensure our app works smoothly even when users are offline, we've created a connectivity scenario for each of our features. This helps us avoid problems and make sure everything runs well for everyone using the app, whether they're online or not._ 
 
 ---
 
