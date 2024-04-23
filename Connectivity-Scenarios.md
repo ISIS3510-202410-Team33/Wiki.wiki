@@ -1,27 +1,4 @@
-####  _To ensure our app works smoothly even when users are offline, we've created a connectivity scenario for each of our features. This helps us avoid problems and make sure everything runs well for everyone using the app, whether they're online or not._ 
-
----
-
-### **Connectivity Scenario for feature 1. Functionality that uses at least one sensor in the phone: GPS for real time update position tracker in the campus map as the user is exploring the campus sites.**
-
-* This is an offline feature which relies only on the phone's GPS sensor, However, it must ensure proper redirection with connectivity check as recommended by the book in the section _Connectivity Antipatterns_ in chapter 10.
-
----
-
-### **Connectivity Scenario for feature 2. Functionality that answers type 2 questions: Enhance accessibility information within the application to provide accurate estimates of travel times for users with mobility constraints, ensuring smoother navigation experiences.**
-
-**Data Handling Strategy:** Permanent Cache
-
-**Parameters to select data handling strategy:**
-- **First use of the app:** Accessibility information for navigation might require certain files or data to work effectively, especially for users with mobility constraints.
-- **Expected offline/online behavior:** As travel times can be critical information for users with mobility constraints, having this data available offline ensures accessibility even when there is no internet connection.
-- **Data expiring policies:** Travel times may not expire frequently, ensuring that the information remains relevant over time.
-- **Frequency of data generation:** Travel times might not change significantly in the short term, resembling a relatively stable dataset.
-- **Storage limits:** While travel time data might require storage, it's crucial for providing a smooth navigation experience for users with mobility constraints.
-
-**Data Fetching Strategy:** Pull
-
-**Reasoning:** Since travel times can vary based on current traffic conditions, it's essential to fetch this data when the user requests it to provide the most up-to-date information. Pull strategy ensures that the application fetches the latest travel time data only when needed, minimizing unnecessary data consumption and keeping the information accurate.
+####  _To ensure our app works smoothly even when users are offline, we've created a connectivity scenario for most of our features. This helps us avoid problems and make sure everything runs well for everyone using the app, whether they're online or not._ 
 
 ---
 
