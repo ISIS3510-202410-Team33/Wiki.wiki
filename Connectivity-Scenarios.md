@@ -4,6 +4,9 @@
 
 ### **Connectivity Scenario for feature 3. Functionality that is context-aware: Provide real-time weather updates and alerts within the application.**
 
+![Screenshot_20240423_154712](https://github.com/ISIS3510-202410-Team33/Wiki/assets/98629277/0039739b-55ae-4b7e-9c96-8c3b9980410d)
+
+
 **Data Handling Strategy:** Temporal Cache
 
 **Parameters to select data handling strategy:**
