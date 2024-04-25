@@ -24,6 +24,8 @@
 
 ### **Connectivity Scenario for feature 4. Functionality that is considered smart features: Gives the user recommendation of different locations and stores around the campus based on the locations they frequent.**
 
+![1](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/bfd9b305-98a4-43e6-9cbf-ac74e11278ba)
+
 **Data Handling Strategy:** Permanent Cache
 
 **Parameters to select data handling strategy:**
@@ -39,6 +41,8 @@
 
 ---
 ### **Connectivity Scenario for feature 5. Functionality that allows user authentication: Implement user authentication for personalized recommendations and saved preferences.**
+
+![2](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/acfa90c2-5c8b-4273-9fb3-55e6af831d9b)
 
 **Data Handling Strategy:** permanent cache (local storage), the app stores the user session, along with the preferences/recommendations in local storage until these expire.
 
@@ -72,3 +76,23 @@
 **Data Fetching Strategy:** Launch-Time
 
 **Reasoning:** Fetching points of interest data from the backend during app launch ensures that the user has access to a comprehensive list of locations from the start. This approach provides a seamless experience for users, allowing them to view and navigate to points of interest without delays or interruptions.
+
+---
+
+### **Connectivity Scenario for feature 7. User notifications shown in a specific page of the main menu.**
+
+![3](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/b7217d81-cd1c-473c-896d-941e68f23d8a)
+
+**Data Handling Strategy:** Temporal Cache
+
+**Parameters to select data handling strategy:**
+- **First use of the app:** We bring the notifications from our database using network requests.
+- **Expected offline/online behavior:** If there is nothing in cache, we show a message saying that user must have connection for fetch thenotifications.
+- **Data expiring policies:** As notifications change frecuently, they expire each time the user opens a new instance of the app.
+- **Frequency of data generation:** They change daily as the news of the campus get updated.
+- **Storage limits:** The storage limit is not a big deal because its RAM of the cache and it will not use a very significative portion of this memory allocation.
+
+**Data Fetching Strategy:** Periodical
+
+**Reasoning:** Fetching notifications data from the backend while the app is being launched ensures that the user has access to a comprehensive list of notifications from the start. This approach provides a seamless experience for users, allowing them to view and navigate his notifications without delays or interruptions.
+
