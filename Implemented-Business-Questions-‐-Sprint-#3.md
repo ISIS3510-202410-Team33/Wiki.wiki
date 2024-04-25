@@ -8,4 +8,4 @@
 ### 2. What are the keywords that describe the campus buildings according to user reviews in our app? (type 4).
 - Being a type 4 questions, this BQ is consumed by third parties interested in our app info and can be easily accessed by our wep page deployed on Django which also renders this info thanks to our analytics processor.
 - Implemented by
-   - Kotlin _Daniel Vargas_
+   - Kotlin: _Daniel Vargas_
