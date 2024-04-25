@@ -5,3 +5,11 @@
 - Implemented by: 
 
     - Kotlin: _Daniel Felipe Vargas_
+
+### 2. User credentials for the app in local storage
+
+- The storage type utilized in this strategy is the user preferences storage. This storage is saved and fetched in a CONTEXT.private mode so we can ensure the user privacy policies. In this strategy, we save the user credentials for auto-login when the user starts the app. If the user doesn't have used the app before, we create a new key-value in the user preferences storage to save his credentiales when he either log in or sign up.
+
+- Implemented by: 
+
+    - Kotlin: _Juan Esteban Coronel_
