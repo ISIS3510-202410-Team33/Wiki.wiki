@@ -11,17 +11,17 @@
 - The user can see the exact address of the building/site they are interested in by using the "Travel" button which redirects him to his google maps application or through his browser indicating with a pointer where the building/site is located. The "Travel" button is in each campus building/site item on the Map Page.
 
 ### Feature #5:
-- The user can see in the main page of the application the weather conditions of the location he is currently standing on. We do this by using the user GPS and an external weather API to track the weather information and display it to the user.
+- The user can see in the main page of the application the weather conditions of the location he is currently standing on. We do this by using the user GPS and an external weather API to track the weather information and display it to the user. When there is no GPS avaliable, we show a message to the user asking him to turn on his GPS.
 
 ### Feature #6:
-- The user can login and register into the application using his credentials.
+- The user can login and register into the application using his credentials. If the user has already log in at least one time in our application, we automatically do the log in for the user when he opens the app. We do this by saving their credentials in local storage so the user doesn't waste time by log in each time he uses the app.
 
 ### Feature #7:
-- The user can log out of the application and log in or sign up from another account into the application. The user can log out from the main page by using the "log out" button under his profile image.
+- The user can log out of the application and log in or sign up from another account into the application. The user can log out from the main page by using the "log out" button under his profile image. Once the user has log out from the application, he will see the the page where he can either log in again or sign up with a new credentials to use the app.
 
 ### Feature #8:
-- The user, using the "Profile" button in the main page, can see his profile and his information in a detailed and eye-catching way.
+- The user, using the "Profile" button in the main page, can see his profile and his information in a detailed and eye-catching way. Here the user can set up the theme for his profile into a dark or light theme. Also, this page shows the user steps walked during the day and other relevant information to keep track of the user preferences within our app.
 
 ### Feature #9:
-- **-New!-** The user can see his notifications given by the app using the "Notifications" logo in the main page of the application. The notifications include news, recommendations, and other interactions with the app or the campus itself.  
+- **-New!-** The user can see his notifications given by the app using the "Notifications" logo in the main page of the application. The notifications include news, recommendations, and other interactions with the app or the campus itself. Here, we also implement the BQ to show the user the most recent news about the recommended buildings he will probably like to hear about.
 
