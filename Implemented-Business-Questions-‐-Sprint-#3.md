@@ -14,5 +14,5 @@
 ### 3. How many steps has the user taken, and how many calories have they burned on average per day while using the app? (type 2).
 - Being a type 2 question, this BQ can be found in the profile section of the app. We give this by proccesing the travels that the user has made.
 - Implemented by
-   - Kotlin: _x_
+   - Kotlin: _Álvaro Bacca_
    - Flutter: _Santiago Forero_
