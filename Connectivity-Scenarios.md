@@ -7,7 +7,7 @@
 ![Screenshot_20240423_154712](https://github.com/ISIS3510-202410-Team33/Wiki/assets/98629277/0039739b-55ae-4b7e-9c96-8c3b9980410d)
 
 
-**Data Handling Strategy:** Temporal Cache
+**Data Handling Strategy:** Temporal Cache, if the app looses connectivity, the app can still provide weather data based on the last retrieved values, while also ensuring the app won't crash if the user looses connectivity. 
 
 **Parameters to select data handling strategy:**
 - **First use of the app:** Weather updates and alerts are required for providing context-aware features.
