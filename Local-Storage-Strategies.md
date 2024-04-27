@@ -29,3 +29,8 @@
 - Implemented by: 
 
     - Flutter: _Santiago Forero_
+
+- In order to have a complete and more useful history of steps made each day, the Kotlin implementation utilizes Room to manage a database for this information. Room allows the team to use SQLite without going to the bare metal implementation of it. Although it becomes slightly slow (and could be cached in future develpments), the data is persistent and other features could be developed around it.
+
+- Implemented by:
+    - Kotlin: _Álvaro Bacca_
