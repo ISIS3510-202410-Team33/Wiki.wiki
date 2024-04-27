@@ -17,7 +17,7 @@
    - Kotlin: _Álvaro Bacca_
    - Flutter: _Santiago Forero_
 
-### 4 What are the user's favorite places, such as green spaces or restaurants, within the campus locations?  
+### 4. What are the user's favorite places, such as green spaces or restaurants, within the campus locations?  
 
 - Being a type 2 question, this BQ is found on the map screen. This information is obtained from the location of the user and the campus.
 - Implemented by
