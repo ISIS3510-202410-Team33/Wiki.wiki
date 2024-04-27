@@ -11,12 +11,12 @@
 
 **Parameters to select data handling strategy:**
 - **First use of the app:** Weather updates and alerts are required for providing context-aware features.
-- **Expected offline/online behavior:** Real-time weather updates necessitate an online connection, but storing data temporarily allows for offline access to recent weather information.
+- **Expected offline/online behaviour:** Real-time weather updates necessitate an online connection, but storing data temporarily allows for offline access to recent weather information.
 - **Data expiring policies:** Weather updates become outdated quickly, making it suitable for temporal caching.
 - **Frequency of data generation:** Weather data changes frequently, requiring periodic updates to provide accurate information.
 - **Storage limits:** Since weather data can consume significant storage space if stored permanently, temporal caching helps manage storage usage effectively.
 
-**Data Fetching Strategy:** Periodical
+**Data Fetching Strategy:** Always online - Periodical
 
 **Reasoning:** Periodical data fetching ensures that the application regularly updates weather information to keep users informed about current conditions. By fetching data at predefined intervals, the app can provide real-time weather updates without overwhelming the user or consuming excessive data bandwidth.
 
