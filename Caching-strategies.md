@@ -5,3 +5,11 @@
 - Implemented by: 
 
     - Kotlin: _Juan Esteban Coronel_ in _UserPreferencesViewModel.kt_
+
+
+### 2. User data
+
+- An attempt was made to cache the user profile data in order to prevent constant backend requests each time the user went into the "Profile" menu. Nonetheless, due to issues with the remote requests, this caching strategy is unavailable, although parts of the SharedPreferences used for this purpose are functional.
+
+- Implemented by:
+    - Kotlin: _Álvaro Bacca_ in _ProfileModel.kt_
