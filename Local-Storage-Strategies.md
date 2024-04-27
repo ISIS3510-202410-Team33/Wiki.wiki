@@ -21,3 +21,11 @@
 - Implemented by: 
 
     - Kotlin: _Juan Esteban Coronel_
+
+### 4. User daily steps and burned calories saved in local storage
+
+- The storage type utilized in this strategy is the app's private internal storage. SharedPreferences allows storing and retrieving key-value pairs persistently. It's ideal for managing app settings and user preferences, or in this case, daily activity. It ensures data security by storing information in the app's private internal storage, simplifying data persistence management without low-level file operations. Overall, SharedPreferences enhances the user experience by maintaining app state and configurations between sessions.
+
+- Implemented by: 
+
+    - Flutter: _Santiago Forero_
