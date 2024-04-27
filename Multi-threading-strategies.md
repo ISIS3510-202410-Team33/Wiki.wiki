@@ -23,3 +23,6 @@
 
     - Kotlin : _Juan Esteban Coronel_
 
+### 4. Room coroutines + suspend functions for step counting
+
+- This strategy utilizes Room's native support for Kotlin coroutines. This utility delays expensive database queries by using background threads, more specifically, it uses Dispatchers.IO. In addition to this, modification functions in the step counter repository are suspended (as in a suspend function), prioritizing computing power for UI tasks.
