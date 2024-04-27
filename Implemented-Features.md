@@ -26,4 +26,4 @@
 - **-New!-** The user can see his notifications given by the app using the "Notifications" logo in the main page of the application. The notifications include news, recommendations, and other interactions with the app or the campus itself. Here, we also implement the BQ to show the user the most recent news about the recommended buildings he will probably like to hear about.
 
 ### Feature #10
-- **-New!-** The user can see how many steps he has done during the day and how many calores he has burned. This information is stored in the app's database, which could be used to keep track of user's sportiveness.
+- **-New!-** The user can see how many steps he has done during the day and how many calories he has burned. This information is stored in the app's database, which could be used to keep track of user's sportiveness in future developments.
