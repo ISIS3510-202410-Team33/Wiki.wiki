@@ -11,10 +11,6 @@
 
 - This strategy implements a coroutine-based ViewModel that utilizes Kotlin coroutines with viewModelScope to execute asynchronous tasks for fetching and updating JSON data (containing the campus relevant locations). It employs Dispatchers.IO for network and disk I/O operations, ensuring they don't block the main thread. The async function is used to perform concurrent tasks asynchronously, returning results as pairs of JSON data and associated messages with the result of the operation.
 
-- Implemented by:
-
-    - Kotlin: _Álvaro Bacca_
-
 - Implemented by: 
 
     - Kotlin : _Daniel Felipe Vargas_
@@ -30,3 +26,8 @@
 ### 4. Room coroutines + suspend functions for step counting
 
 - This strategy utilizes Room's native support for Kotlin coroutines. This utility delays expensive database queries by using background threads, more specifically, it uses Dispatchers.IO. In addition to this, modification functions in the step counter repository are suspended (as in a suspend function), prioritizing computing power for UI tasks.
+
+
+- Implemented by:
+
+    - Kotlin: _Álvaro Bacca_
