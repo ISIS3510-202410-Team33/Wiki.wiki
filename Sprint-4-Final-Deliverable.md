@@ -1,6 +1,6 @@
-## deliverable 1
+## Value proposition
 
-xxxxxxxx
+
 
 ## deliverable 2
 
