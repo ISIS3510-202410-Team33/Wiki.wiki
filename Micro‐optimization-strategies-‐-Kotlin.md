@@ -661,22 +661,20 @@ Enhanced exception handling provides better logging and error management, aiding
     featureCrashHandler.logCrash("display", e)
 }
 ```
-
-### Micro-Optimization 5: Improved RecyclerView Adapter
-
-**Explanation:**
-Using RecyclerView with a custom adapter improves performance and memory efficiency for handling a large number of images.
-
-**Original Code:**
-```kotlin
-// Implementation of ImageAdapter
-```
-
-**Optimized Code:**
-```kotlin
-// Implementation of ImageAdapter
-```
 ---
+
+- So now, with the code optimized, let's take a look at how the activity performs now:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/173e0088-d994-4c10-8c43-f2b3e76784e4)
+
+- As we can see, the memory keep the same but the CPU usage improve to a maximum of 26%!, which is not a lot, but give us a more deep understanding of what to do to improve this feature. Now, let's see the threading:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/6c670267-521d-4bb5-8143-9a7208f72848)
+
+
+- And, as can be seen in the previous capture, the number of threads keep almost the same but now there is no excesive use of the Glide threading to cache the images once they have been already load into memory!
+
+# Fifth pool of strategies
 
 
 
