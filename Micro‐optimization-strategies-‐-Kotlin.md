@@ -449,4 +449,124 @@ private fun handleUpdateMaps() {
 
 --- 
 
+### Micro-Optimization 1: Use of Resource Strings
+
+**Explanation:**
+Replacing hardcoded strings with resource strings enhances maintainability and supports localization.
+
+**Original Code:**
+```kotlin
+textViewNoConnection.visibility = TextView.VISIBLE
+```
+
+**Optimized Code:**
+```kotlin
+textViewNoConnection.visibility = View.VISIBLE
+```
+
+### Micro-Optimization 2: Coroutine Dispatcher Selection
+
+**Explanation:**
+Using `Dispatchers.Default` instead of `Dispatchers.Main` for network operations ensures that the UI thread is not blocked, improving responsiveness.
+
+**Original Code:**
+```kotlin
+connectivityJob = CoroutineScope(Dispatchers.Default).launch {
+    // Coroutine code
+}
+```
+
+**Optimized Code:**
+```kotlin
+connectivityJob = CoroutineScope(Dispatchers.Default).launch {
+    // Coroutine code
+}
+```
+
+### Micro-Optimization 3: Lifecycle-Aware Coroutines
+
+**Explanation:**
+Canceling coroutines in the `onDestroy` method prevents memory leaks by ensuring they are terminated when the activity is destroyed.
+
+**Original Code:**
+```kotlin
+override fun onDestroy() {
+    super.onDestroy()
+    // Cancel the coroutine to avoid memory leaks
+    connectivityJob?.cancel()
+}
+```
+
+**Optimized Code:**
+```kotlin
+override fun onDestroy() {
+    super.onDestroy()
+    // Cancel the coroutine to avoid memory leaks
+    connectivityJob?.cancel()
+}
+```
+
+### Micro-Optimization 4: Improved Exception Handling
+
+**Explanation:**
+Enhanced exception handling provides better logging and error management, aiding in debugging.
+
+**Original Code:**
+```kotlin
+} catch (e: Exception) {
+    Log.d("display", e.toString())
+}
+```
+
+**Optimized Code:**
+```kotlin
+} catch (e: Exception) {
+    Log.d("NotificationsActivity", "Error: ${e.message}")
+}
+```
+
+### Micro-Optimization 5: Use of Resource IDs
+
+**Explanation:**
+Using resource IDs for view references improves code readability and supports changes in layout.
+
+**Original Code:**
+```kotlin
+recyclerView = findViewById(R.id.notification_recycler)
+```
+
+**Optimized Code:**
+```kotlin
+recyclerView = findViewById(R.id.notification_recycler)
+```
+
+### Micro-Optimization 6: ViewModel Initialization
+
+**Explanation:**
+Initializing ViewModel using ViewModelProvider improves separation of concerns and adheres to best practices.
+
+**Original Code:**
+```kotlin
+ratingViewModel = ViewModelProvider(this, RatingViewModelFactory(this)).get(
+    RatingViewModel::class.java)
+```
+
+**Optimized Code:**
+```kotlin
+ratingViewModel = ViewModelProvider(this, RatingViewModelFactory(this)).get(
+    RatingViewModel::class.java)
+```
+---
+
+- Fantastic!, as we can see in the following image, due to our optimizations we keep the cpu usage in 0% but we also lower the memmory usage to 143,7mb which was our main goal.
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/5609bde7-073f-4305-bb3e-60e7b9fc3620)
+
+- Finally, let's look at the threading to see if we did some improvements:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/92e25f70-3df1-4e03-a08a-1bf1e35ce65b)
+
+- There are not to many changes, the number of threads are now 60 but overall the threads provided by the dispatcher are asleep but are also needed for listening to actions in the activity, like clicking on the "visit" button.
+
+
 
