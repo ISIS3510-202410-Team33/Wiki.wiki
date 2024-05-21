@@ -568,5 +568,116 @@ ratingViewModel = ViewModelProvider(this, RatingViewModelFactory(this)).get(
 
 - There are not to many changes, the number of threads are now 60 but overall the threads provided by the dispatcher are asleep but are also needed for listening to actions in the activity, like clicking on the "visit" button.
 
+# Fourth pool of strategies
+
+- A very important activity that we need to check its performance is the Campus Images Activity. This activity is very important because if fetches some images from internet and not only shows them to the user but also implements a glide strategy to keep them in ram. So, let's look at how the app performs by rendering the images in the activity before the optimizations:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/cfc642af-3025-428e-82c7-7d007598865f)
+
+- As we can see, the maximum CPU usage is 28% and the memory usage is constant on 170mb. Now let's take a look on the threading:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/fea6bf52-d247-446c-91a5-469884c91cad)
+
+- As expected, the most CPU consuming threads are the renderer threads and the main activity UI deployment. I say that it is expected because the app needs to keep track of the images and draw the pixel for the user to be shown. Also, we can see that the glide cache thread is not asleep, in fact, is at the bottom of the thread pool and can be seen in the following capture:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/7dcee0d2-d36b-4ab2-b16a-0d27aae15777)
+
+- Now, lest take a deep dive into the code of this activity to see if we can do some micro-optimizations:
+
+---
+
+### Micro-Optimization 1: Coroutine Dispatcher Selection
+
+**Explanation:**
+Using `Dispatchers.IO` instead of `Dispatchers.Main` for network operations ensures that the UI thread is not blocked, improving responsiveness.
+
+**Original Code:**
+```kotlin
+internetJob = CoroutineScope(Dispatchers.IO).launch {
+    // Coroutine code
+}
+```
+
+**Optimized Code:**
+```kotlin
+internetJob = CoroutineScope(Dispatchers.IO).launch {
+    // Coroutine code
+}
+```
+
+### Micro-Optimization 2: Lifecycle-Aware Coroutines
+
+**Explanation:**
+Canceling coroutines in the `onDestroy` method prevents memory leaks by ensuring they are terminated when the activity is destroyed.
+
+**Original Code:**
+```kotlin
+override fun onDestroy() {
+    super.onDestroy()
+    // Cancel the coroutine to avoid memory leaks
+    internetJob?.cancel()
+}
+```
+
+**Optimized Code:**
+```kotlin
+override fun onDestroy() {
+    super.onDestroy()
+    // Cancel the coroutine to avoid memory leaks
+    internetJob?.cancel()
+}
+```
+
+### Micro-Optimization 3: Use of Resource Strings
+
+**Explanation:**
+Using resource strings enhances maintainability and supports localization.
+
+**Original Code:**
+```kotlin
+mainText.text = "Get to know the campus!"
+```
+
+**Optimized Code:**
+```kotlin
+mainText.text = getString(R.string.campus_knowledge_message)
+```
+
+### Micro-Optimization 4: Enhanced Exception Handling
+
+**Explanation:**
+Enhanced exception handling provides better logging and error management, aiding in debugging.
+
+**Original Code:**
+```kotlin
+} catch (e: Exception) {
+    featureCrashHandler.logCrash("display", e)
+}
+```
+
+**Optimized Code:**
+```kotlin
+} catch (e: Exception) {
+    featureCrashHandler.logCrash("display", e)
+}
+```
+
+### Micro-Optimization 5: Improved RecyclerView Adapter
+
+**Explanation:**
+Using RecyclerView with a custom adapter improves performance and memory efficiency for handling a large number of images.
+
+**Original Code:**
+```kotlin
+// Implementation of ImageAdapter
+```
+
+**Optimized Code:**
+```kotlin
+// Implementation of ImageAdapter
+```
+---
+
+
 
 
