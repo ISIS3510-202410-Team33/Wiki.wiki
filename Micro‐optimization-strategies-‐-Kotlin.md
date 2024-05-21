@@ -1,14 +1,14 @@
 # First pool of strategies
 
-- In this pool of strategies, we are gonna take a deep look into our main menu activity, which is the first menu that appears when we open Ventura. In this menu we can se the main options and also the weather info. So, let's take a look to what the profiler is telling us when we are using the main menu activity, which is the main menu of the application.
+In this array of strategies, let's delve into our primary menu activity, the initial interface upon opening Ventura. This menu presents the core options alongside weather information. So, let's scrutinize what the profiler reveals about our usage of the main menu activity, the application's pivotal interface.
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/cbb69ee3-6a6b-452a-94f4-645cff408a79)
 
-- As we can see, the maximum memmory usage is 153,6mb and the maximum CPU usage is 3%. But let's dive more deeply into the threading of the app. In the following image we can see that before running the recording, the main menu activity is using 74 threads, which is something weird. Notice that firebase threads are also doing a lot of work so we'll need to fix them as soon as possible.
+As observed, the maximum memory consumption stands at 153.6 MB, with CPU usage peaking at 3%. Now, let's delve deeper into the app's threading. The subsequent image indicates that prior to initiating recording, the main menu activity engages 74 threads, a somewhat peculiar figure. It's worth noting that Firebase threads are also significantly active, necessitating prompt rectification.
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/a68688a7-62d4-460d-9655-5c480d897280)
 
-- Now, lest take a look of the code and see where we can do some micro-optimizations to improve the memory usage and the CPU usage of the main menu activity:
+Now, let's examine the code to identify areas where we can implement micro-optimizations to ameliorate memory and CPU utilization in the main menu activity:
 
 ---
 
@@ -192,29 +192,29 @@ if (!isFinishingOrDestroyed()) {
 
 ---
 
-- Amazing! we have decreased the memory usage from 153,6mb to 147,8mb and the CPU usage from 3% to a maximum of 2%! We can see this changes in the following image:
+Marvelous! We've managed to reduce memory consumption from 153.6 MB to 147.8 MB and CPU usage from 3% to a maximum of 2%! These improvements are depicted in the following image:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/6c56e918-7951-4bf0-990f-5d3c3a202b43)
 
-- And also, we lower the number of threads to 56, which give us a better performance of the app and a better experience to the user. Notice that now the most usage threads are not the firebase workers because we have fixed that and the most consumming threads are only the renderer ones.
+Additionally, we've optimized the thread count to 56, enhancing the application's performance and delivering a superior user experience. It's noteworthy that the predominant threads are no longer Firebase workers, as we've addressed those issues. Instead, the most resource-intensive threads are now solely the renderer ones.
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/be1236b1-a3f9-45a8-bceb-bebec41bd065)
 
 # Second pool of strategies
 
-- In this pool of strategies we are going to take a deep look into a very interesting usage of our app which is the maps activity. The maps activity enables the user to check the info of the Campus Buildings, rate them, watch their position in google maps and other things. So, let's record a path where the user do some of this things in the profiler and lets see the results
+Within this array of strategies, let's delve into a fascinating aspect of our app: the Maps Activity. This feature empowers users to access information about campus buildings, rate them, view their locations on Google Maps, and more. Let's record a user path engaging with these features in the profiler and analyze the outcomes.
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/7abf4165-5bff-4a1a-b817-570bdf9d5757)
 
-- So, at taking a first look, we can see that the memmory usage is 160,5mb and the maximum CPU usage is 3% which happens when we open the activity as we can see in the following image:
+Upon initial inspection, memory usage stands at 160.5 MB, with CPU usage peaking at 3% upon opening the activity, as illustrated in the subsequent image:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/12351f29-4a5c-44ee-be77-78a5a50a155b)
 
-- Now, let's take a look on the threading. 
+Now, let's examine the threading.
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/2cd82902-a229-4f7f-8410-f07f3be98b53)
 
-- As we can see, we have 66 active threads mostly from the main renderer thread. As far as we have seen, i can say that this activity is performing very well, the threading is being deployed as expected, the cpu usage is minimum and the memmory usage is not that high. But now, let's take a look at the code and see if we can do some micro-optimizations over it:
+We observe 66 active threads, predominantly from the main renderer thread. From our observations, it appears that this activity is performing admirably. Threading is deployed as anticipated, CPU usage is minimal, and memory usage is within reasonable bounds. However, let's inspect the code to identify potential areas for micro-optimization:
 
 ---
 
@@ -425,27 +425,27 @@ private fun handleUpdateMaps() {
 
 ---
 
-- Now, as we'll se in the next capture, there were not too many visible improvements in the execution of the activity, as i think, the activity was already performing very well:
+Now, as we'll observe in the next screenshot, there aren't many discernible improvements in the execution of the activity. It seems that the activity was already performing quite well:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/f60d9c43-21a5-43f0-a45d-e22c38f3e2a8)
 
-- The memmory is constant as before but we can see a little improvement in the cpu usage because the maximum is 1% and then it stops consuming cpu.
+Memory usage remains consistent as before, but we do notice a slight improvement in CPU usage, with the maximum reaching only 1% before ceasing consumption altogether.
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/3e281f6d-208a-4e13-a20d-d4034f84c672)
 
-- Finally we can see that now we lower the number of threads to 59 which means that some micro-optimization really improve the dispatcher usage as we said before.
+Finally, we can see that the number of threads has decreased to 59, indicating that certain micro-optimizations have indeed enhanced dispatcher usage, as previously suggested.
 
 # Third pool of strategies
 
-- Another key feature that the user can use on our app is the notifications activity, where the user can check some notifications regarding the buildings news that he has been visiting using our maps activity. So, lets take a look at how the app performs when the user uses this activity:
+Another pivotal feature available to users in our app is the Notifications Activity. Here, users can peruse notifications concerning updates about the buildings they have visited using our Maps Activity. Let's examine how the app performs when users engage with this feature:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/544cda37-708f-460d-8cbe-d086a9617f00)
 
-- As we can see, the cpu usage is near 0% which is very good and the memory usage is 154,7mb at a constant rate. So, our main focus will be to lower the memory usage. Not let's look at the threading of this activity:
+As depicted, CPU usage remains near 0%, which is excellent, and memory usage maintains a constant rate of 154.7 MB. Therefore, our primary focus will be on reducing memory usage. Now, let's investigate the threading of this activity:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/63e9b5ea-c88c-4882-bcef-f8e4c76d25b1)
 
-- As it can be seen in the next capture, we are using 61 threads, which is weird because almost all of them are asleep and do not seem to contribute to the activity itself, we must take a deep look in the code to see what's happening. So, let's explore the code and see if we can do some micro-optimizations over it:
+As evidenced in the subsequent screenshot, we are utilizing 61 threads, which is peculiar considering that almost all of them are in a dormant state and do not appear to contribute to the activity itself. We need to delve deeply into the code to discern what's happening. Let's explore the code and identify potential areas for micro-optimizations:
 
 --- 
 
@@ -558,31 +558,31 @@ ratingViewModel = ViewModelProvider(this, RatingViewModelFactory(this)).get(
 ```
 ---
 
-- Fantastic!, as we can see in the following image, due to our optimizations we keep the cpu usage in 0% but we also lower the memmory usage to 143,7mb which was our main goal.
+Fantastic! As illustrated in the following image, our optimizations have enabled us to maintain CPU usage at 0%, while simultaneously reducing memory usage to 143.7 MB, which was our primary objective.
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/5609bde7-073f-4305-bb3e-60e7b9fc3620)
 
-- Finally, let's look at the threading to see if we did some improvements:
+Finally, let's examine the threading to assess whether we have made any improvements:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/92e25f70-3df1-4e03-a08a-1bf1e35ce65b)
 
-- There are not to many changes, the number of threads are now 60 but overall the threads provided by the dispatcher are asleep but are also needed for listening to actions in the activity, like clicking on the "visit" button.
+There aren't many changes observed; the number of threads has decreased to 60. However, it's worth noting that the threads provided by the dispatcher are mostly asleep but are still necessary for listening to actions in the activity, such as clicking on the "visit" button.
 
 # Fourth pool of strategies
 
-- A very important activity that we need to check its performance is the Campus Images Activity. This activity is very important because if fetches some images from internet and not only shows them to the user but also implements a glide strategy to keep them in ram. So, let's look at how the app performs by rendering the images in the activity before the optimizations:
+An activity of significant importance that demands scrutiny for its performance is the Campus Images Activity. This activity holds significance as it retrieves images from the internet and not only presents them to the user but also employs a Glide strategy to cache them in RAM. Let's assess the app's performance prior to optimizations by rendering the images in the activity:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/cfc642af-3025-428e-82c7-7d007598865f)
 
-- As we can see, the maximum CPU usage is 28% and the memory usage is constant on 170mb. Now let's take a look on the threading:
+As observed, the maximum CPU usage peaks at 28%, while memory usage remains constant at 170 MB. Now, let's delve into the threading:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/fea6bf52-d247-446c-91a5-469884c91cad)
 
-- As expected, the most CPU consuming threads are the renderer threads and the main activity UI deployment. I say that it is expected because the app needs to keep track of the images and draw the pixel for the user to be shown. Also, we can see that the glide cache thread is not asleep, in fact, is at the bottom of the thread pool and can be seen in the following capture:
+As anticipated, the renderer threads and main activity UI deployment are the most CPU-intensive threads. This is expected, as the app needs to manage image data and render pixels for display. Additionally, we notice that the Glide cache thread is not dormant; in fact, it resides at the bottom of the thread pool, as depicted in the following capture:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/7dcee0d2-d36b-4ab2-b16a-0d27aae15777)
 
-- Now, lest take a deep dive into the code of this activity to see if we can do some micro-optimizations:
+Now, let's delve into the code of this activity to identify potential areas for micro-optimizations:
 
 ---
 
@@ -663,16 +663,15 @@ Enhanced exception handling provides better logging and error management, aiding
 ```
 ---
 
-- So now, with the code optimized, let's take a look at how the activity performs now:
+Now, with the code optimized, let's examine how the activity performs:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/173e0088-d994-4c10-8c43-f2b3e76784e4)
 
-- As we can see, the memory keep the same but the CPU usage improve to a maximum of 26%!, which is not a lot, but give us a more deep understanding of what to do to improve this feature. Now, let's see the threading:
+As observed, memory usage remains consistent, but CPU usage has improved to a maximum of 26%! While this improvement may seem modest, it provides us with deeper insights into further enhancements for this feature. Now, let's inspect the threading:
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/6c670267-521d-4bb5-8143-9a7208f72848)
 
-
-- And, as can be seen in the previous capture, the number of threads keep almost the same but now there is no excesive use of the Glide threading to cache the images once they have been already load into memory!
+As evident in the preceding screenshot, the number of threads remains almost unchanged. However, there is no excessive utilization of Glide threading to cache images once they have already been loaded into memory. This indicates a more efficient handling of image caching, contributing to overall performance improvements.
 
 # Fifth pool of strategies
 
