@@ -1,4 +1,4 @@
-# First strategies pool
+# First pool of strategies
 
 - First, let's take a look to what the profiler is telling us when we are using the main menu activity, which is the main menu of the application.
 
