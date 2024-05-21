@@ -421,3 +421,14 @@ private fun handleUpdateMaps() {
 }
 ```
 
+---
+
+- Now, as we'll se in the next capture, there were not too many visible improvements in the execution of the activity, as i think, the activity was already performing very well:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/f60d9c43-21a5-43f0-a45d-e22c38f3e2a8)
+
+- The memmory is constant as before but we can see a little improvement in the cpu usage because the maximum is 1% and then it stops consuming cpu.
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/3e281f6d-208a-4e13-a20d-d4034f84c672)
+
+- Finally we can see that now we lower the number of threads to 59 which means that some micro-optimization really improve the dispatcher usage as we said before.
