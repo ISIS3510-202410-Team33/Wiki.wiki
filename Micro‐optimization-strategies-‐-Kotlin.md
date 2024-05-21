@@ -214,7 +214,9 @@ if (!isFinishingOrDestroyed()) {
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/2cd82902-a229-4f7f-8410-f07f3be98b53)
 
-- As we can see, we have 66 active threads mostly from the main renderer thread. As far as we have seen, i can say that this activity is performing very well, the threading is being deployed as expected, the cpu usage is minimum and the memmory usage is not that high. But now, let's take a look at the code and see if we can do some micro-optimizations over it.
+- As we can see, we have 66 active threads mostly from the main renderer thread. As far as we have seen, i can say that this activity is performing very well, the threading is being deployed as expected, the cpu usage is minimum and the memmory usage is not that high. But now, let's take a look at the code and see if we can do some micro-optimizations over it:
+
+---
 
 ### Micro-Optimization 1: Lazy Initialization of ViewModels
 
@@ -432,3 +434,19 @@ private fun handleUpdateMaps() {
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/3e281f6d-208a-4e13-a20d-d4034f84c672)
 
 - Finally we can see that now we lower the number of threads to 59 which means that some micro-optimization really improve the dispatcher usage as we said before.
+
+# Third pool of strategies
+
+- Another key feature that the user can use on our app is the notifications activity, where the user can check some notifications regarding the buildings news that he has been visiting using our maps activity. So, lets take a look at how the app performs when the user uses this activity:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/544cda37-708f-460d-8cbe-d086a9617f00)
+
+- As we can see, the cpu usage is near 0% which is very good and the memory usage is 154,7mb at a constant rate. So, our main focus will be to lower the memory usage. Not let's look at the threading of this activity:
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/63e9b5ea-c88c-4882-bcef-f8e4c76d25b1)
+
+- As it can be seen in the next capture, we are using 61 threads, which is weird because almost all of them are asleep and do not seem to contribute to the activity itself, we must take a deep look in the code to see what's happening. So, let's explore the code and see if we can do some micro-optimizations over it:
+
+--- 
+
+
