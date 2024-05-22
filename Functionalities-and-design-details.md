@@ -76,7 +76,7 @@
 
 * Being a type 2 question, this BQ can be found in the profile section of the app. We give this by proccesing the number of steps that the user has made during the day.
 
-### 4. What is the closest location to the user, green areas or restaurants, within the campus locations? (type 2)
+4. What is the closest location to the user, green areas or restaurants, within the campus locations? (type 2)
 
 * Being a type 2 question, this BQ is found on the map screen. This information is obtained from the location of the user and the campus.
 
