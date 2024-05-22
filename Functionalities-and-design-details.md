@@ -30,15 +30,56 @@
 
 1. The user can manually add their courses, store their information and keep track of their courses in a more centralized way. This functionality is displayed when in the main menu the user clicks on the "courses" banner.
 
+2. The user can manually add and register future meetings in the application as if it were a virtual agenda. This functionality is displayed when in the main menu the user clicks on the "agenda" banner.
+
+3. The user can manually add and record the grades he/she has been getting for his/her registered courses. Thus, it is intended to generate a visual record where the user can observe how his grades are going so far. This functionality is displayed when in the main menu the user clicks on the "grades" banner.
+
 # Implemented BQ's
 
 ### BQ's from sprint 2
 
-asdasd
+1. What new locations around the campus could the user be interested in based on their frequently visited areas? (type 2).
+
+* Being a type 2 question, this BQ can be found in the map navigation section of the app.
+
+2. Is there any weather condition that could hinder the user's arrival to their desired destination? (such as rain or hail) (type 2).
+
+* Being a type 2 question, this BQ can be found in the main menu of our app.
+
+3. Which features are most frequently used by users, and what is the average usage time for each of them? (type 1 + 3).
+
+* Being a type 1/3 feature, it can be found in the firebase Google Analytics engine dashboard
+
+4. Which campus amenities or facilities receive the highest user ratings or positive feedback? (type 2).
+
+* Being a type 2 question, this BQ can be found in the map navigation section of the app.
+
+5. Which areas of the campus experience the highest concentration of user activity according to the usage of our app? (type 4).
+
+* This business question can be acceded by executing its corresponding python pipeline fount in the analytics engine repository. 
+
+6. Which features present the most amount of crashes throughout the day, according to the crashlytics engine? (type 1 + 3)
+
+* Being a type 1/3 feature, it can be found in the firebase Google crashlytics engine.
 
 ### BQ's from sprint 3
 
-asdasd
+1. What news about the campus could the user be interested in based on their frequently visited areas? (type 2).
+
+* Being a type 2 question, this BQ can be found in the notifications section of the app. We give this information rendering the info from the analytics processor answer to the view itself.
+
+2. What are the keywords that describe the campus buildings according to user reviews in our app? (type 4).
+
+* Being a type 4 question, this BQ is consumed by third parties interested in our app info and can be easily accessed by our webpage, deployed on Django which also renders this information thanks to our analytics engine.
+
+3. How many steps has the user taken, and how many calories have they burned per day while using the app? (type 2).
+
+* Being a type 2 question, this BQ can be found in the profile section of the app. We give this by proccesing the number of steps that the user has made during the day.
+
+### 4. What is the closest location to the user, green areas or restaurants, within the campus locations? (type 2)
+
+* Being a type 2 question, this BQ is found on the map screen. This information is obtained from the location of the user and the campus.
+
 
 ### BQ's from sprint 4
 
