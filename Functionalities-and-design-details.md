@@ -83,8 +83,6 @@
 
 ### BQ's from sprint 4
 
-Sure! Here are six new business questions:
-
 1. **What are the most popular study spots on campus based on user check-ins and reviews?** (Type 4)
    - This business question can be found in the "Campus Insights" section of the ventura web page, providing valuable information for third-parties looking for ideal study locations.
 
