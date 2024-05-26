@@ -83,7 +83,25 @@
 
 ### BQ's from sprint 4
 
-asdasd
+Sure! Here are six new business questions:
+
+1. **What are the most popular study spots on campus based on user check-ins and reviews?** (Type 4)
+   - This business question can be found in the "Campus Insights" section of the ventura web page, providing valuable information for third-parties looking for ideal study locations.
+
+2. **Which campus events or activities have the highest attendance rates and positive feedback from users?** (Type 4)
+   - This business question can be found in the "Events & Activities" section of the ventura web page, helping users discover and participate in popular campus happenings.
+
+3. **What are the peak hours for campus shuttle services, and which routes experience the highest demand?** (Type 4)
+   - This business question is accessible through the transportation dashboard, providing insights for optimizing shuttle schedules and routes.
+
+4. **Which campus amenities or facilities receive the most user requests for improvement or maintenance?** (Type 2)
+   - This business question can be found in the "Feedback & Suggestions" section of the app, facilitating communication between users and campus management for facility enhancements.
+
+5. **What are the most preferred food places options among students based on their buildings visits history and ratings?** (Type 2)
+   - This business question can be found in the "Food places Recommendations" section of the app, offering personalized food places suggestions based on user preferences and past experiences.
+
+6. **How do user demographics influence usage patterns of the campus map feature?** (Type 1 + 3)
+   - This business question is explored through demographic analysis tools, providing insights into the usage behavior of different user segments and informing facility management decisions.
 
 # Implemented Strategies
 
