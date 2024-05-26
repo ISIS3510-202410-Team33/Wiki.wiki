@@ -46,28 +46,12 @@ Ventura is a mobile application designed to enhance the campus experience for st
 - **Feature:** Users can track their steps, calories burned, and manage their courses and events.
 - **Value:** Health tracking features encourage a healthier lifestyle, while academic management tools help users stay organized and focused on their goals.
 
-### Implemented Business Questions
-
-To ensure Ventura meets the needs of its users and supports the university's objectives, we have addressed several critical business questions:
-
-1. **How can we improve campus navigation and user experience?**
-   - Ventura's navigation and travel features directly address this by providing accurate and real-time information.
-
-2. **How can we enhance user engagement and gather valuable feedback?**
-   - The rating and feedback system allows users to share their experiences, which can be used to improve campus services.
-
-3. **How can we integrate useful external information seamlessly?**
-   - The integration with Google Maps and weather APIs provides users with comprehensive and relevant information without leaving the app.
-
-4. **How can we encourage a healthy and active campus community?**
-   - The health tracking features promote physical activity and well-being among users.
-
 ### Proposed Revenue Model
 
 Ventura's revenue model is designed to be sustainable and supportive of the university community:
 
-1. **Freemium Model:**
-   - Basic features are free for all users, while premium features, such as advanced health tracking, personalized academic planning tools, and exclusive events notifications, are available through a subscription.
+1. **Free Model:**
+   - Basic features are free for all users: such as advanced health tracking, personalized academic planning tools, and exclusive events notifications, are available.
 
 2. **Partnerships and Sponsorships:**
    - Collaborate with local businesses, fitness centers, and restaurants to offer promotions and discounts to users. These partnerships can provide additional revenue streams through sponsorship deals and targeted advertising.
