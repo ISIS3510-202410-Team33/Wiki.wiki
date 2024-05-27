@@ -46,6 +46,10 @@ Ventura is a mobile application designed to enhance the campus experience for st
 - **Feature:** Users can track their steps, calories burned, and manage their courses and events.
 - **Value:** Health tracking features encourage a healthier lifestyle, while academic management tools help users stay organized and focused on their goals.
 
+**11. High Precision Routing:**
+- **Feature:** Users can ask for specific, step-by-step instructions to get from a specific place (such as a classroom) to another specific place inside the university.
+- **Value:** This guidance system provides photographs and very specific route details that other apps map-apps do not provide.
+
 ### Proposed Revenue Model
 
 Ventura's revenue model is designed to be sustainable and supportive of the university community:
