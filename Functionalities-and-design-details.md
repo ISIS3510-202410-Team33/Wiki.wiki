@@ -105,4 +105,4 @@
 
 - [Kotlin Strategies](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Kotlin-Strategies-%E2%80%90-Sprint-4)
 
-- Dart Strategies
+- [Dart Strategies](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Flutter-Strategies-%E2%80%90-Sprint-4)
