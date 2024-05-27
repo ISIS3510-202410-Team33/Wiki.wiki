@@ -2,41 +2,77 @@
 
 ### 1. Strategy for the new feature "Courses"
 
-```kotlin
-private fun listenToNetworkChanges() {
-    CoroutineScope(Dispatchers.Main).launch {
-        while (isActive) {
-            val currentlyConnected = isNetworkAvailable()
-            if (currentlyConnected != isConnected) {
-                isConnected = currentlyConnected
-                if (!isConnected) {
-                    snackbar.visibility = View.VISIBLE
-                } else {
-                    snackbar.visibility = View.GONE
-                    showNetworkRecoveredNotification()
-                }
-            }
-            delay(2000) // Check connectivity every 2 seconds
+```dart
+
+  void _startInternetCheckIsolate() async {
+    print("Creating isolate...");
+    _isolate =
+        await Isolate.spawn(_checkInternetIsolate, _receivePort.sendPort);
+    print("Isolate Created ");
+    // Escuchar el puerto para recibir mensajes del Isolate.
+    _receivePort.listen((dynamic data) {
+      if (_started) {
+        if (_isConnected != data) {
+          print("Cambio conexion: ${data ? 'Conectado' : 'Desconectado'}");
+          spreadConnectionState(data);
         }
+      }
+      else {
+        spreadConnectionState(data);
+      }
+      _started = true;
+      _isConnected = data;
+    });
+  }
+
+  // Método que se ejecutará en el Isolate.
+  static void _checkInternetIsolate(SendPort sendPort) {
+    Timer.periodic(const Duration(seconds: 1), (timer) async {
+      bool isConnected = await _checkInternetConnection();
+      sendPort.send(isConnected);
+    });
+  }
+
+  // Método para verificar la conexión a Internet.
+  static Future<bool> _checkInternetConnection() async {
+    try {
+      final result = await InternetAddress.lookup("google.com").timeout(const Duration(seconds: 3));
+    
+      if (result.isNotEmpty && result[0].rawAddress.isNotEmpty) {
+        return true;
+      } else {
+        return false;
+      }
+    }  catch (_) {
+      return false;
     }
-}
-```
+  }
 
-```kotlin
-private fun isNetworkAvailable(): Boolean {
-    val activeNetwork = connectivityManager.activeNetwork ?: return false
-    val networkCapabilities = connectivityManager.getNetworkCapabilities(activeNetwork) ?: return false
-    return networkCapabilities.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) ||
-            networkCapabilities.hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR)
-}
-```
+  //Llamar este metodo para verificar si hay conexión a internet, de manera independiente al isolate.
+  Future<bool> isInternetConnected() async {
+    bool value = await _checkInternetConnection();
+    return value;
+  }
 
-```kotlin
-override fun onDestroy() {
-    super.onDestroy()
-    // Cancel all coroutines when the activity is destroyed
-    CoroutineScope(Dispatchers.Main).cancel()
+  bool isConnected() {
+    return _isConnected;
+  }
+
+  void disposeConnection() {
+    _receivePort.close();
+    _isolate.kill();
+  }
+
+  void spreadConnectionState(bool state) {
+    notify(ConnectionEvent(connection: state)) ;
+  }
 }
+
+class ConnectionEvent extends ViewEvent {
+  bool connection;
+  ConnectionEvent({required this.connection}) : super("ConnectionEvent");
+}
+
 ```
 
 The `listenToNetworkChanges()` function utilizes Kotlin Coroutines to continuously monitor network connectivity:
