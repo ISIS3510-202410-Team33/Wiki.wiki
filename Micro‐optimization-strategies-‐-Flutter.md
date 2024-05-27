@@ -61,12 +61,12 @@ The following image corresponds to the performance analysis that is obtained whe
 The firstLocationModel check is done before calling setState to avoid unnecessary calls.
 
 **Before:**
-```flutter
+```dart
 print("Recommended list: ${_viewModel.recommendedList}");
 ```
 
 **After:**
-```flutter
+```dart
 El print fue eliminado para limpiar el código
 ```
 
@@ -76,7 +76,7 @@ El print fue eliminado para limpiar el código
 The firstLocationModel check is done before calling setState to avoid unnecessary calls.
 
 **Before:**
-```flutter
+```dart
 setState(() {
   if (firstLocationModel != null){
     _recommendedLocationName = firstLocationModel.name;
@@ -85,7 +85,7 @@ setState(() {
 ```
 
 **After:**
-```kotlin
+```dart
 if (firstLocationModel != null) {
   setState(() {
     _recommendedLocationName = firstLocationModel.name;
@@ -99,7 +99,7 @@ if (firstLocationModel != null) {
 The return type was changed to Future<void> to indicate that the function is asynchronous and can have an await call.
 
 **Before:**
-```flutter
+```dart
 void _launchURL() async {
   if (_recommendedLocationName != null) {
     final url = Uri.https('campusinfo.uniandes.edu.co', "/es/recursos/edificios/bloqueml/");
@@ -113,7 +113,7 @@ void _launchURL() async {
 ```
 
 **After:**
-```flutter
+```dart
 Future<void> _launchURL() async {
   if (_recommendedLocationName != null) {
     final url = Uri.https('campusinfo.uniandes.edu.co', "/es/recursos/edificios/bloqueml/");
@@ -131,7 +131,7 @@ Future<void> _launchURL() async {
 I simplified the onTap syntax and used EdgeInsets.symmetric instead of EdgeInsets.only.
 
 **Before:**
-```flutter
+```dart
 GestureDetector(
   onTap: _hasConnection ? () {
     _launchURL();
@@ -167,7 +167,7 @@ GestureDetector(
 ```
 
 **After:**
-```flutter
+```dart
 GestureDetector(
   onTap: _hasConnection ? _launchURL : null,
   child: Padding(
