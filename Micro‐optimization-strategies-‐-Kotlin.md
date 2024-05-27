@@ -1,4 +1,4 @@
-# First pool of strategies
+# 1st pool of strategies
 
 In this array of strategies, let's delve into our primary menu activity, the initial interface upon opening Ventura. This menu presents the core options alongside weather information. So, let's scrutinize what the profiler reveals about our usage of the main menu activity, the application's pivotal interface.
 
@@ -200,7 +200,7 @@ Additionally, we've optimized the thread count to 56, enhancing the application'
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/146017623/be1236b1-a3f9-45a8-bceb-bebec41bd065)
 
-# Second pool of strategies
+# 2nd pool of strategies
 
 Within this array of strategies, let's delve into a fascinating aspect of our app: the Maps Activity. This feature empowers users to access information about campus buildings, rate them, view their locations on Google Maps, and more. Let's record a user path engaging with these features in the profiler and analyze the outcomes.
 
@@ -435,7 +435,7 @@ Memory usage remains consistent as before, but we do notice a slight improvement
 
 Finally, we can see that the number of threads has decreased to 59, indicating that certain micro-optimizations have indeed enhanced dispatcher usage, as previously suggested.
 
-# Third pool of strategies
+# 3rd pool of strategies
 
 Another pivotal feature available to users in our app is the Notifications Activity. Here, users can peruse notifications concerning updates about the buildings they have visited using our Maps Activity. Let's examine how the app performs when users engage with this feature:
 
@@ -568,7 +568,7 @@ Finally, let's examine the threading to assess whether we have made any improvem
 
 There aren't many changes observed; the number of threads has decreased to 60. However, it's worth noting that the threads provided by the dispatcher are mostly asleep but are still necessary for listening to actions in the activity, such as clicking on the "visit" button.
 
-# Fourth pool of strategies
+# 4th pool of strategies
 
 An activity of significant importance that demands scrutiny for its performance is the Campus Images Activity. This activity holds significance as it retrieves images from the internet and not only presents them to the user but also employs a Glide strategy to cache them in RAM. Let's assess the app's performance prior to optimizations by rendering the images in the activity:
 
@@ -673,6 +673,42 @@ As observed, memory usage remains consistent, but CPU usage has improved to a ma
 
 As evident in the preceding screenshot, the number of threads remains almost unchanged. However, there is no excessive utilization of Glide threading to cache images once they have already been loaded into memory. This indicates a more efficient handling of image caching, contributing to overall performance improvements.
 
+# 5th pool of strategies
+The High Precision Route (HPR) activity is fundamental to guide users in the campus. It works by showing users pictures of a route from a specific place, such as a classroom, to another specific place. This is done in order to beat big players such as Google Maps and Waze by having a classroom-grain guiding system. However, in order to achieve this, the app must make numerous network requests, which consume a considerable amount of CPU. Most importantly, identical requests can be repeated (for example, getting a building's site list), which results in unnecesary network calls. This is not only a waste of CPU but also of energy, as the underlying components of a network request are known to be expensive. 
 
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/23512503/cc025a2d-ad57-4d23-b42b-cb310223b37d)
+An initial execution shows that CPU usage peaks at 21% in the most demanding queries to the backend. This behaviour repeats a number of times.
 
+### The tradeoff: RAM for CPU + Battery
+Knowing the following facts, a caching strategy + connection pool strategy would be suitable:
+1. The expected app behaviour has repeated network requests with same results
+2. Network requests are expensive in terms of CPU and energy consumption due to the need of connectivity hardware
+3. Creating network connections is expensive (as is creating most objects in Java)
+4. Simultaneous requests on a single connection become slow
 
+### Micro-optimization 1: OkHttp3 Connection Pool
+`
+// Alive duration is long due to the fact that walking inside of university may take time
+private val connectionPool = ConnectionPool(5, 5, TimeUnit.MINUTES)
+`
+A connection pool for OkHttp3 can speed up network requests. It reduces CPU consumption as new connections don't need to be created for each request. Thus, a very small amount of energy is also saved. However, RAM usage increases in order to keep the idle connections. Nonetheless, we believe its a worthy tradeoff.
+
+### "Micro"-optimization 2: OkHttp3 Caching
+It's not properly a micro optimization technique, but it reduces the number of repeated network requests required. This, in turn, reduces CPU consumption, at the cost of RAM. Still, we believe this is the right call given the current user circumstances (walking towards his destination).
+
+`
+    private val cacheSize = (20 * 1024 * 1024).toLong() // 20 MB
+    private val cache = Cache(context.cacheDir, cacheSize)
+    private val okHttpClient = OkHttpClient.Builder()
+        .connectionPool(connectionPool)
+        .cache(cache)
+        .build()
+    private val retrofit = Retrofit.Builder()
+        .baseUrl(BuildConfig.DJANGO_BACKEND_URL)
+        .client(okHttpClient)
+        .addConverterFactory(GsonConverterFactory.create())
+        .build()
+`
+
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/23512503/cbfc2d2b-5881-498b-ae56-7e98c92ff533)
+Although the first requests are as demanding as the ones in the previous version, the latter ones only peak at 5% of CPU capacity, showing a decrease of 16% in repeated requests. In the test scenario used, the app's RAM usage just increased from 196.9 MB to 201.6 MB. 
