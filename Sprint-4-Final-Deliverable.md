@@ -10,3 +10,7 @@
 ## Functionalities
 
 - [Functionalities and design details](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Functionalities-and-design-details)
+
+## Ethics component
+
+- Ethics video
