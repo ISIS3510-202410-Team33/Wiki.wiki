@@ -157,6 +157,7 @@ class ScheduleRepository {
     await prefs.setInt('next_id', nextId + 1);
   }
 }
+```
 
 - **SharedPreferences Initialization**: The repository initializes SharedPreferences for storing event data.
 
