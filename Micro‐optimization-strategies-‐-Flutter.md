@@ -9,7 +9,7 @@ The following image corresponds to the performance analysis that is obtained whe
 
 As It can be seen, when the application first loads the screen there are performance issues during widget rendering, more specifically during shader compilation in the build of Login View. Therefore the following changes were made to the code: 
 
-- Code before
+- **Code before**
 
 ``` dart 
 
@@ -25,7 +25,7 @@ As It can be seen, when the application first loads the screen there are perform
 
 ```
 
-- Code After
+- **Code After**
 
 ``` dart 
 
