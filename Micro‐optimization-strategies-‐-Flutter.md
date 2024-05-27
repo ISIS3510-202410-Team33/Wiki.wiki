@@ -58,7 +58,7 @@ The following image corresponds to the performance analysis that is obtained whe
 
 
 ## Locations screen 
-## Profile screen 
+
 ## Notifications screen 
 ### 1. Elimination of the print in _find Recommended Location:
 
