@@ -136,7 +136,36 @@ In summary, this Dart code effectively manages Internet connectivity monitoring 
 
 # Local storage strategies
 
-### 1. Strategy for the new feature "Courses"
+### 1. Strategy for the new feature "Schedule"
+
+The local storage strategy employed in the `ScheduleRepository` utilizes SharedPreferences for efficient data retrieval and persistence. The repository stores event data locally using key-value pairs, where each event is stored with a unique identifier as the key and its attributes serialized as a JSON string.
+
+```dart
+import 'package:shared_preferences/shared_preferences.dart';
+
+class ScheduleRepository {
+  static const String _keyPrefix = 'schedule_';
+
+  // Function to add a new event to SharedPreferences
+  void addSchedule(Schedule schedule) async {
+    final SharedPreferences prefs = await SharedPreferences.getInstance();
+    final int nextId = prefs.getInt('next_id') ?? 0;
+    final String key = '$_keyPrefix$nextId';
+    final String value = jsonEncode(schedule.toJson());
+    
+    await prefs.setString(key, value);
+    await prefs.setInt('next_id', nextId + 1);
+  }
+}
+
+- **SharedPreferences Initialization**: The repository initializes SharedPreferences for storing event data.
+
+- **Generating Unique Keys**: Each event is assigned a unique identifier using an incremental counter retrieved from SharedPreferences.
+
+- **Serialization**: Event objects are serialized into JSON strings before being stored in SharedPreferences.
+
+This strategy provides an efficient way to store and retrieve events locally using SharedPreferences in Flutter/Dart. Events are persisted on the device and can be retrieved efficiently when needed.
+
 
 
 
