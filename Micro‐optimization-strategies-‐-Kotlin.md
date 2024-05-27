@@ -687,16 +687,16 @@ Knowing the following facts, a caching strategy + connection pool strategy would
 4. Simultaneous requests on a single connection become slow
 
 ### Micro-optimization 1: OkHttp3 Connection Pool
-`
+```
 // Alive duration is long due to the fact that walking inside of university may take time
 private val connectionPool = ConnectionPool(5, 5, TimeUnit.MINUTES)
-`
+```
 A connection pool for OkHttp3 can speed up network requests. It reduces CPU consumption as new connections don't need to be created for each request. Thus, a very small amount of energy is also saved. However, RAM usage increases in order to keep the idle connections. Nonetheless, we believe its a worthy tradeoff.
 
 ### "Micro"-optimization 2: OkHttp3 Caching
 It's not properly a micro optimization technique, but it reduces the number of repeated network requests required. This, in turn, reduces CPU consumption, at the cost of RAM. Still, we believe this is the right call given the current user circumstances (walking towards his destination).
 
-`
+```
     private val cacheSize = (20 * 1024 * 1024).toLong() // 20 MB
     private val cache = Cache(context.cacheDir, cacheSize)
     private val okHttpClient = OkHttpClient.Builder()
@@ -708,7 +708,7 @@ It's not properly a micro optimization technique, but it reduces the number of r
         .client(okHttpClient)
         .addConverterFactory(GsonConverterFactory.create())
         .build()
-`
+```
 
 ![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/23512503/cbfc2d2b-5881-498b-ae56-7e98c92ff533)
 Although the first requests are as demanding as the ones in the previous version, the latter ones only peak at 5% of CPU capacity, showing a decrease of 16% in repeated requests. In the test scenario used, the app's RAM usage just increased from 196.9 MB to 201.6 MB. 
