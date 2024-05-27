@@ -3,7 +3,50 @@
 The optimisation strategies described below are based on the performance of the various functionalities of each screen. A comparison is made between the performance before the optimisations and after the modifications have been made. Also, regarding the data collected on GPU rendering, and according to Flutter's official notation, a frame is considered irregular if it takes more than ~16 ms to complete (for 60 FPS devices).
 
 ## Log in screen 
-The following image corresponds to the performance analysis that is obtained when the application paints the screen for the first time 
+The following image corresponds to the performance analysis that is obtained when the application paints the screen for the first time:
+
+![first_time_performance](https://github.com/ISIS3510-202410-Team33/Wiki/assets/78177466/ee9457cf-50c4-4949-81ca-c71af5dc8476)
+
+As It can be seen, when the application first loads the screen there are performance issues during widget rendering, more specifically during shader compilation in the build of Login View. Therefore the following changes were made to the code: 
+
+- Code before
+
+``` dart 
+
+  Widget build(BuildContext context) {
+
+    SystemChrome.setPreferredOrientations([
+      DeviceOrientation.portraitUp,
+      DeviceOrientation.portraitDown,
+    ]);
+    return Container(
+        decoration: const BoxDecoration(
+
+
+```
+
+- Code After
+
+``` dart 
+
+  Widget build(BuildContext context) {
+
+    final double phoneHeight = MediaQuery.of(context).size.height;
+    final double phoneWidth = MediaQuery.of(context).size.width;
+
+    SystemChrome.setPreferredOrientations([
+      DeviceOrientation.portraitUp,
+      DeviceOrientation.portraitDown,
+    ]);
+    return Container(
+        decoration: const BoxDecoration(
+
+// ...All calls to MediaQuery have been redefined.
+
+```
+
+
+
 
 ## Main menu screen 
 The following image corresponds to the performance analysis that is obtained when the application paints the screen for the first time 
