@@ -13,4 +13,4 @@
 
 ## Ethics component
 
-- Ethics video
+- [Ethics video](https://youtu.be/QBu14vjbbTA)
