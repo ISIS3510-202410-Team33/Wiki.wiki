@@ -173,7 +173,59 @@ This strategy provides an efficient way to store and retrieve events locally usi
 
 # Multi-threading strategies
 
+
 ### 1. Strategy for the new feature "Courses"
+
+Dart Futures and asynchronous functions provide a powerful mechanism for handling concurrency in Flutter applications. Asynchronous operations, such as database queries and file I/O, can be executed concurrently without blocking the main thread, ensuring a responsive user interface.
+
+```dart
+Future<Database> get database async {
+  if (_database != null) return _database!;
+  _database = await _initDatabase();
+  return _database!;
+}
+```
+
+- **async/await**: The `get database` function is marked as asynchronous (`async`), allowing it to use `await` for non-blocking operations. It retrieves the database instance asynchronously, ensuring that it doesn't block the main thread while waiting for the database to be initialized.
+
+```dart
+Future<Database> _initDatabase() async {
+  Directory documentsDirectory = await getApplicationDocumentsDirectory();
+  String path = join(documentsDirectory.path, 'grades.db');
+  return await openDatabase(
+    path,
+    version: 1,
+    onCreate: _onCreate,
+  );
+}
+```
+
+- **async Database Initialization**: The `_initDatabase` function initializes the database asynchronously by creating a directory in the application's documents directory and opening a database file. This operation is performed asynchronously to avoid blocking the main thread.
+
+```dart
+Future<void> saveGrade(Grade grade) async {
+  Database db = await instance.database;
+  await db.insert('grades', grade.toJson(), conflictAlgorithm: ConflictAlgorithm.replace);
+}
+```
+
+- **Asynchronous Database Operations**: Database operations, such as saving a grade, are performed asynchronously using `async/await`. This ensures that the UI remains responsive while database operations are executed in the background.
+
+```dart
+Future<List<Grade>> getGrades() async {
+  Database db = await instance.database;
+  final List<Map<String, dynamic>> maps = await db.query('grades');
+
+  return List.generate(maps.length, (i) {
+    return Grade.fromJson(maps[i]);
+  });
+}
+```
+
+- **Asynchronous Data Retrieval**: Data retrieval from the database is performed asynchronously using `async/await`. This ensures that UI updates can continue while the database query is executed in the background.
+
+By leveraging Dart's asynchronous programming model, the `GradesRepository` achieves efficient multi-threading and background task execution while maintaining UI responsiveness. Asynchronous functions simplify concurrency management and promote clean, readable code, enhancing the overall maintainability of the application. Additionally, proper resource management ensures resource efficiency and prevents potential issues associated with blocking the main thread.
+```
 
 
 
