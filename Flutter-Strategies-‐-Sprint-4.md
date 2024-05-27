@@ -74,39 +74,53 @@ class ConnectionEvent extends ViewEvent {
 }
 
 ```
+Isolate Initialization (_startInternetCheckIsolate):
+This method sets up an isolate to monitor Internet connectivity. It comprises several steps:
 
-The `listenToNetworkChanges()` function utilizes Kotlin Coroutines to continuously monitor network connectivity:
+Isolate Creation:
 
-1. **CoroutineScope**: It starts a coroutine within the main dispatcher, ensuring that the UI updates are performed on the main thread.
+The _startInternetCheckIsolate() function initializes an isolate using Isolate.spawn. This ensures that Internet connectivity monitoring operates in a separate process, preventing it from blocking the main thread.
+Port Listening:
 
-2. **isActive Check**: The coroutine runs indefinitely until it's explicitly canceled (`isActive` property remains true).
+It establishes a ReceivePort to listen for messages from the isolate. Upon receiving a message, it checks for changes in the Internet connection status and triggers appropriate actions.
+Connection Monitoring:
 
-3. **Network Availability Check**: It calls the `isNetworkAvailable()` function to determine the current network status.
+Within the isolate, the _checkInternetIsolate function executes periodic checks for Internet connectivity using a timer. This function continuously sends the connection status to the receiving port.
+Isolate Function (_checkInternetIsolate):
+This function runs inside the isolate and is responsible for periodically checking Internet connectivity.
 
-4. **UI Update**: If there's a change in connectivity status compared to the previous state (`currentlyConnected != isConnected`), it updates the `isConnected` flag and adjusts the UI accordingly. For example, if the network is disconnected, it makes the snackbar visible to notify the user.
+Periodic Check:
 
-5. **Delay**: It pauses execution for a specified interval (in this case, 2000 milliseconds or 2 seconds) before rechecking the connectivity status. This prevents excessive battery drain and network traffic.
+It utilizes a Timer.periodic function to repeatedly perform Internet connectivity checks at regular intervals.
+Connection Verification:
 
-The `isNetworkAvailable()` function verifies if there's an active network connection and if it's capable of transmitting data over Wi-Fi or cellular networks:
+The _checkInternetConnection function is called within the timer's execution. It verifies Internet connectivity by attempting to lookup the "google.com" address with a timeout of 3 seconds.
+Internet Connectivity Verification (_checkInternetConnection):
+This function verifies Internet connectivity by attempting to resolve the "google.com" address.
 
-1. **Active Network Retrieval**: It retrieves the active network using the `ConnectivityManager`.
+Lookup Attempt:
 
-2. **Network Capabilities**: It obtains the network capabilities associated with the active network.
+It uses InternetAddress.lookup to resolve the "google.com" address.
+Timeout Handling:
 
-3. **Capability Check**: It checks if the network supports either Wi-Fi or cellular transmission, indicating that it's available for data transfer.
+A timeout of 3 seconds is set for the lookup operation to prevent blocking. If the lookup succeeds and returns a non-empty result, it confirms Internet connectivity.
+Utility Methods:
+isInternetConnected():
 
-The `onDestroy()` method ensures proper cleanup when the activity is destroyed. It cancels all coroutines started within the `CoroutineScope` associated with the main dispatcher:
+This method allows independent checking of Internet connectivity without involving the isolate.
+isConnected():
 
-1. **Superclass Invocation**: It calls the superclass's `onDestroy()` method to perform any additional cleanup tasks.
+It retrieves the current Internet connection status.
+disposeConnection():
 
-2. **Coroutine Cancellation**: It cancels all coroutines initiated within the main dispatcher's scope using `cancel()` method. This prevents any lingering coroutine executions after the activity is no longer active, avoiding potential memory leaks.
+Cleans up resources associated with the connection monitoring, including closing the receive port and terminating the isolate.
+Event Notification (spreadConnectionState):
+This method notifies listeners about changes in the Internet connection status by emitting a ConnectionEvent.
 
-By implementing this connectivity strategy, the `CoursesActivity` ensures that it stays informed about network changes and provides timely feedback to the user. The use of Kotlin Coroutines allows for efficient asynchronous programming, enabling continuous network monitoring without blocking the UI thread. Additionally, proper cleanup during activity destruction promotes resource efficiency and prevents potential issues associated with background operations.
+ConnectionEvent Class:
+This class defines an event structure to encapsulate changes in the Internet connection status. It includes a boolean field connection to represent the current connection state.
 
-
-
-
-
+In summary, this Dart code efficiently manages Internet connectivity monitoring using isolates, ensuring non-blocking behavior and providing flexibility for handling connection changes. The structured approach allows for clear understanding and maintenance of the codebase.
 
 
 
