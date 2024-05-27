@@ -231,6 +231,36 @@ By leveraging Dart's asynchronous programming model, the `GradesRepository` achi
 
 # Caching strategies
 
-### 1. Strategy for the new feature "Courses"
+### 1. Approach for the "Courses" Feature Enhancement
 
+In order to boost efficiency and mitigate frequent file I/O operations, the repository employs an LRU (Least Recently Used) cache to retain recently accessed course data in memory. By storing frequently accessed courses locally in memory, this caching mechanism effectively reduces the need for disk reads, thereby enhancing overall performance.
+
+```dart
+final courseCache = LruCache<String, List<Course>>(10);
+```
+
+- **Initialization of LRU Cache**: An LRU cache is initialized with a capacity of 10 entries.
+
+- **Cache Handling**: The repository manages course data by caching it upon retrieval from the file, and updating the cache when new courses are added or accessed.
+
+When retrieving course data, the repository first checks the in-memory cache. If the cache contains the required data and it's up-to-date, it's returned directly. Otherwise, the repository retrieves the data from the file, updates the cache, and returns the fetched data. This approach optimizes performance by ensuring that frequently accessed data is readily available in memory, thereby reducing access latency.
+
+```dart
+List<Course> getCourses() {
+  final cachedCourses = getCoursesFromCache();
+  if (cachedCourses.isNotEmpty()) {
+    return cachedCourses;
+  } else {
+    final courses = getCoursesFromFile();
+    courseCache.put("courses", courses);
+    return courses;
+  }
+}
+```
+
+- **Cache Lookup**: The repository verifies the cache for the existence of course data.
+
+- **Handling Cache Misses**: In case the cache is empty or outdated, the repository fetches the data from the file, updates the cache with the retrieved data, and returns it.
+
+By integrating file-based storage with in-memory caching, the `CourseRepository` ensures efficient data persistence and retrieval. While file storage maintains data durability, the LRU cache enhances performance by minimizing disk reads and keeping frequently accessed data readily available in memory. This local storage strategy strikes a balance between data persistence and performance optimization, laying a robust foundation for managing course data within the application.
 
