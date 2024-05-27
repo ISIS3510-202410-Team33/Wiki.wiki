@@ -103,7 +103,7 @@
 6. **How do user demographics influence usage patterns of the campus map feature?** (Type 1 + 3)
    - This business question is explored through demographic analysis tools, providing insights into the usage behavior of different user segments and informing facility management decisions.
 
-7. **What is the fastest route I can take to go from site A to site B? (Type 2)
+7. **What is the fastest route I can take to go from site A to site B?** (Type 2)
    - This business question is solved through a shortest-path algorithm running on the back as well carefully constructed mobile components which make the experience go smoothly.
 
 # Implemented Strategies
