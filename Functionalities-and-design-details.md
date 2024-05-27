@@ -34,6 +34,8 @@
 
 3. The user can manually add and record the grades he/she has been getting for his/her registered courses. Thus, it is intended to generate a visual record where the user can observe how his grades are going so far. This functionality is displayed when in the main menu the user clicks on the "grades" banner.
 
+4. The user can find routes to specific sites, such as classrooms, labs or offices, by using the image-guided "High Precision Routes" functionality. It is intended to show pictures as we would see the path when walking, which makes it easier to understand and follow.
+
 # Implemented BQ's
 
 ### BQ's from sprint 2
@@ -100,6 +102,9 @@
 
 6. **How do user demographics influence usage patterns of the campus map feature?** (Type 1 + 3)
    - This business question is explored through demographic analysis tools, providing insights into the usage behavior of different user segments and informing facility management decisions.
+
+7. **What is the fastest route I can take to go from site A to site B? (Type 2)
+   - This business question is solved through a shortest-path algorithm running on the back as well carefully constructed mobile components which make the experience go smoothly.
 
 # Implemented Strategies
 
