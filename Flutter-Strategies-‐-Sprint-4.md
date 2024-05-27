@@ -74,53 +74,61 @@ class ConnectionEvent extends ViewEvent {
 }
 
 ```
-Isolate Initialization (_startInternetCheckIsolate):
-This method sets up an isolate to monitor Internet connectivity. It comprises several steps:
+### `_startInternetCheckIsolate()`
 
-Isolate Creation:
+The `_startInternetCheckIsolate()` method initializes an isolate to monitor Internet connectivity. Here's what it does:
 
-The _startInternetCheckIsolate() function initializes an isolate using Isolate.spawn. This ensures that Internet connectivity monitoring operates in a separate process, preventing it from blocking the main thread.
-Port Listening:
+1. **Isolate Creation**:
+   - It initiates an isolate using `Isolate.spawn`, ensuring that Internet connectivity monitoring operates independently in a separate process.
 
-It establishes a ReceivePort to listen for messages from the isolate. Upon receiving a message, it checks for changes in the Internet connection status and triggers appropriate actions.
-Connection Monitoring:
+2. **Port Listening**:
+   - Establishes a `ReceivePort` to listen for messages from the isolate. Upon receiving a message, it triggers actions based on changes in the Internet connection status.
 
-Within the isolate, the _checkInternetIsolate function executes periodic checks for Internet connectivity using a timer. This function continuously sends the connection status to the receiving port.
-Isolate Function (_checkInternetIsolate):
+3. **Connection Monitoring**:
+   - Executes periodic checks for Internet connectivity within the isolate using `_checkInternetIsolate`. These checks occur at regular intervals to ensure up-to-date status.
+
+### `_checkInternetIsolate()`
+
 This function runs inside the isolate and is responsible for periodically checking Internet connectivity.
 
-Periodic Check:
+1. **Periodic Check**:
+   - Utilizes `Timer.periodic` to perform Internet connectivity checks at regular intervals.
 
-It utilizes a Timer.periodic function to repeatedly perform Internet connectivity checks at regular intervals.
-Connection Verification:
+2. **Connection Verification**:
+   - Calls `_checkInternetConnection()` within the timer's execution to verify Internet connectivity.
 
-The _checkInternetConnection function is called within the timer's execution. It verifies Internet connectivity by attempting to lookup the "google.com" address with a timeout of 3 seconds.
-Internet Connectivity Verification (_checkInternetConnection):
+### `_checkInternetConnection()`
+
 This function verifies Internet connectivity by attempting to resolve the "google.com" address.
 
-Lookup Attempt:
+1. **Lookup Attempt**:
+   - Uses `InternetAddress.lookup` to resolve the "google.com" address.
 
-It uses InternetAddress.lookup to resolve the "google.com" address.
-Timeout Handling:
+2. **Timeout Handling**:
+   - Sets a timeout of 3 seconds for the lookup operation to prevent blocking. If successful, it confirms Internet connectivity.
 
-A timeout of 3 seconds is set for the lookup operation to prevent blocking. If the lookup succeeds and returns a non-empty result, it confirms Internet connectivity.
-Utility Methods:
-isInternetConnected():
+### Utility Methods:
 
-This method allows independent checking of Internet connectivity without involving the isolate.
-isConnected():
+1. **`isInternetConnected()`**:
+   - Enables independent checking of Internet connectivity without involving the isolate.
 
-It retrieves the current Internet connection status.
-disposeConnection():
+2. **`isConnected()`**:
+   - Retrieves the current Internet connection status.
 
-Cleans up resources associated with the connection monitoring, including closing the receive port and terminating the isolate.
-Event Notification (spreadConnectionState):
-This method notifies listeners about changes in the Internet connection status by emitting a ConnectionEvent.
+3. **`disposeConnection()`**:
+   - Cleans up resources associated with connection monitoring, including closing the receive port and terminating the isolate.
 
-ConnectionEvent Class:
-This class defines an event structure to encapsulate changes in the Internet connection status. It includes a boolean field connection to represent the current connection state.
+### `spreadConnectionState()`
 
-In summary, this Dart code efficiently manages Internet connectivity monitoring using isolates, ensuring non-blocking behavior and providing flexibility for handling connection changes. The structured approach allows for clear understanding and maintenance of the codebase.
+This method notifies listeners about changes in the Internet connection status by emitting a `ConnectionEvent`.
+
+### `ConnectionEvent` Class:
+
+Defines an event structure to encapsulate changes in the Internet connection status. The `connection` field represents the current connection state.
+
+In summary, this Dart code effectively manages Internet connectivity monitoring using isolates, ensuring non-blocking behavior and flexibility for handling connection changes. The structured approach facilitates understanding and maintenance of the codebase.
+
+
 
 
 
