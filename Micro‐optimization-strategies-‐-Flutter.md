@@ -49,15 +49,15 @@ const was used to define immutable widgets, improving performance. In addition, 
 // ...All calls to MediaQuery have been redefined.
 
 ```
+By performing the performance tests again, a significant improvement has been observed that keeps response times below the established threshold. However, it is important to note that further work is needed to further reduce this gap.
 
-
-
+![last_time_performance](https://github.com/ISIS3510-202410-Team33/Wiki/assets/78177466/7380d4b3-ad4d-407a-ab1c-b1291dd12a0c)
 
 ## Main menu screen 
+
 The following image corresponds to the performance analysis that is obtained when the application paints the screen for the first time 
 
 
-## Locations screen 
 
 ## Notifications screen 
 ### 1. Elimination of the print in _find Recommended Location:
