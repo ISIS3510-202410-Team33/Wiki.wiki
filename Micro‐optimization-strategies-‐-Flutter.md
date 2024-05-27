@@ -9,6 +9,11 @@ The following image corresponds to the performance analysis that is obtained whe
 
 As It can be seen, when the application first loads the screen there are performance issues during widget rendering, more specifically during shader compilation in the build of Login View. Therefore the following changes were made to the code: 
 
+### 1. Optimization with const and efficient use of MediaQuery: 
+
+const was used to define immutable widgets, improving performance. In addition, instead of repeatedly calling MediaQuery.of(context), its result was stored in a variable to avoid redundant calculations.
+
+
 - **Code before**
 
 ``` dart 
