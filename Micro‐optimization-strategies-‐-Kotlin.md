@@ -710,5 +710,5 @@ It's not properly a micro optimization technique, but it reduces the number of r
         .build()
 ```
 
-![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/23512503/cbfc2d2b-5881-498b-ae56-7e98c92ff533)
+![image](https://github.com/ISIS3510-202410-Team33/Wiki/assets/23512503/9a37bd34-9309-4f0b-9789-5206fe22c84a)
 Although the first requests are as demanding as the ones in the previous version, the latter ones only peak at 5% of CPU capacity, showing a decrease of 16% in repeated requests. In the test scenario used, the app's RAM usage just increased from 196.9 MB to 201.6 MB. 
