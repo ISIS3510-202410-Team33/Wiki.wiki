@@ -5,6 +5,7 @@
 ## Micro-optimizations
 
 - [Micro-optimization strategies - Kotlin](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Micro%E2%80%90optimization-strategies-%E2%80%90-Kotlin)
+- [Micro-optimization strategies - Flutter](https://github.com/ISIS3510-202410-Team33/Wiki/wiki/Micro%E2%80%90optimization-strategies-%E2%80%90-Flutter)
 
 ## Functionalities
 
