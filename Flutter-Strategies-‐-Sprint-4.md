@@ -174,7 +174,7 @@ This strategy provides an efficient way to store and retrieve events locally usi
 # Multi-threading strategies
 
 
-### 1. Strategy for the new feature "Courses"
+### 1. Strategy for the new feature "Grades"
 
 Dart Futures and asynchronous functions provide a powerful mechanism for handling concurrency in Flutter applications. Asynchronous operations, such as database queries and file I/O, can be executed concurrently without blocking the main thread, ensuring a responsive user interface.
 
