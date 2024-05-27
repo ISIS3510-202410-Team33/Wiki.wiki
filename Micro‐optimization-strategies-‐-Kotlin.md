@@ -673,8 +673,6 @@ As observed, memory usage remains consistent, but CPU usage has improved to a ma
 
 As evident in the preceding screenshot, the number of threads remains almost unchanged. However, there is no excessive utilization of Glide threading to cache images once they have already been loaded into memory. This indicates a more efficient handling of image caching, contributing to overall performance improvements.
 
-# Fifth pool of strategies
-
 
 
 
