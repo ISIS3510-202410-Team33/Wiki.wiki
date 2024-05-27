@@ -1,6 +1,6 @@
  # Eventual connectivity strategies
 
-### 1. Strategy for the new feature "Courses"
+### 1. New strategy for most of the screens
 
 ```dart
 
