@@ -225,9 +225,6 @@ Future<List<Grade>> getGrades() async {
 - **Asynchronous Data Retrieval**: Data retrieval from the database is performed asynchronously using `async/await`. This ensures that UI updates can continue while the database query is executed in the background.
 
 By leveraging Dart's asynchronous programming model, the `GradesRepository` achieves efficient multi-threading and background task execution while maintaining UI responsiveness. Asynchronous functions simplify concurrency management and promote clean, readable code, enhancing the overall maintainability of the application. Additionally, proper resource management ensures resource efficiency and prevents potential issues associated with blocking the main thread.
-```
-
-
 
 
 
